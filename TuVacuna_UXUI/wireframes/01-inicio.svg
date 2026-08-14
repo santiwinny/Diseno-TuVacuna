@@ -1,0 +1,270 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="4160" viewBox="0 0 1440 4160" fill="none">
+<rect width="1440" height="4160" fill="#FFFFFF"/>
+<g id="01 Navegación">
+<text x="40" y="46" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#A8AFB9" text-anchor="start" letter-spacing="1">01</text>
+<text x="40" y="61" font-family="Inter, sans-serif" font-size="9.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="0.9">NAV</text>
+<rect x="0" y="0" width="1440" height="88" rx="0" fill="#FFFFFF"/>
+<path d="M0 88H1440" stroke="#DCE0E6" stroke-width="1"/>
+<rect x="100" y="30" width="28" height="28" rx="8" fill="#B9BFC8"/>
+<text x="140" y="49" font-family="Inter, sans-serif" font-size="19" font-weight="700" fill="#3F4753" text-anchor="start" letter-spacing="0">TuVacuna</text>
+<text x="470" y="49" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#8A929D" text-anchor="start" letter-spacing="0">Cómo funciona</text>
+<text x="600" y="49" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#8A929D" text-anchor="start" letter-spacing="0">Funciones</text>
+<text x="696" y="49" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#8A929D" text-anchor="start" letter-spacing="0">Progreso</text>
+<text x="780" y="49" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#8A929D" text-anchor="start" letter-spacing="0">Médicos</text>
+<rect x="1190" y="28" width="150" height="32" rx="16.0" fill="#3F4753"/>
+<text x="1265.0" y="48.5" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.2">Crear cuenta</text>
+<text x="100" y="112" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="1.1">LOGO + 4 SECCIONES + CTA PRINCIPAL</text>
+</g>
+<g id="02 Hero">
+<text x="40" y="148" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#A8AFB9" text-anchor="start" letter-spacing="1">02</text>
+<text x="40" y="163" font-family="Inter, sans-serif" font-size="9.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="0.9">HERO</text>
+<rect x="0" y="88" width="1440" height="620" rx="0" fill="#FFFFFF"/>
+<rect x="100" y="158" width="193.6" height="24" rx="12.0" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="196.8" y="174.0" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#8A929D" text-anchor="middle" letter-spacing="0.6">CALENDARIO NACIONAL · 2026</text>
+<rect x="100" y="206" width="500" height="42" rx="4" fill="#3F4753"/>
+<rect x="100" y="258" width="560" height="42" rx="4" fill="#3F4753"/>
+<rect x="100" y="310" width="400" height="42" rx="4" fill="#3F4753"/>
+<text x="680" y="236" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="1.1">TITULAR · 3 RENGLONES</text>
+<rect x="100" y="388" width="420" height="9" rx="4.5" fill="#EDEFF2"/>
+<rect x="100" y="403" width="420" height="9" rx="4.5" fill="#EDEFF2"/>
+<rect x="100" y="418" width="260.4" height="9" rx="4.5" fill="#EDEFF2"/>
+<rect x="100" y="460" width="210" height="48" rx="24.0" fill="#3F4753"/>
+<text x="205.0" y="488.5" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.2">Empezar mi carnet</text>
+<rect x="326" y="460" width="180" height="48" rx="24.0" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="416.0" y="488.5" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#3F4753" text-anchor="middle" letter-spacing="0.2">Ya tengo cuenta</text>
+<path d="M100 552H660" stroke="#DCE0E6" stroke-width="1"/>
+<text x="100" y="590" font-family="Inter, sans-serif" font-size="26" font-weight="700" fill="#3F4753" text-anchor="start" letter-spacing="0">42</text>
+<rect x="100" y="604" width="110" height="7" rx="3.5" fill="#EDEFF2"/>
+<rect x="100" y="616" width="80" height="7" rx="3.5" fill="#EDEFF2"/>
+<text x="290" y="590" font-family="Inter, sans-serif" font-size="26" font-weight="700" fill="#3F4753" text-anchor="start" letter-spacing="0">1.240+</text>
+<rect x="290" y="604" width="110" height="7" rx="3.5" fill="#EDEFF2"/>
+<rect x="290" y="616" width="80" height="7" rx="3.5" fill="#EDEFF2"/>
+<text x="480" y="590" font-family="Inter, sans-serif" font-size="26" font-weight="700" fill="#3F4753" text-anchor="start" letter-spacing="0">6 min</text>
+<rect x="480" y="604" width="110" height="7" rx="3.5" fill="#EDEFF2"/>
+<rect x="480" y="616" width="80" height="7" rx="3.5" fill="#EDEFF2"/>
+<text x="100" y="644" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="1.1">3 MÉTRICAS DE CONFIANZA</text>
+<rect x="880" y="148" width="150" height="330" rx="10" fill="#EDEFF2" stroke="#C9CED6" stroke-width="1"/>
+<path d="M880 148L1030 478M1030 148L880 478" stroke="#C9CED6" stroke-width="1"/>
+<rect x="895.0" y="300.0" width="120" height="26" rx="13" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="955.0" y="317.0" font-family="Inter, sans-serif" font-size="11" font-weight="500" fill="#8A929D" text-anchor="middle" letter-spacing="0.4">FRASCO PRINCIPAL</text>
+<rect x="838" y="114" width="234" height="398" rx="0" fill="None" stroke="#A8AFB9" stroke-width="1"/>
+<text x="838" y="104" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="1.1">RETÍCULA DE MEDICIÓN</text>
+<rect x="1120" y="132" width="74" height="150" rx="8" fill="#EDEFF2" stroke="#C9CED6" stroke-width="1"/>
+<path d="M1120 132L1194 282M1194 132L1120 282" stroke="#C9CED6" stroke-width="1"/>
+<rect x="1097.0" y="194.0" width="120" height="26" rx="13" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="1157.0" y="211.0" font-family="Inter, sans-serif" font-size="11" font-weight="500" fill="#8A929D" text-anchor="middle" letter-spacing="0.4">AMPOLLA</text>
+<rect x="1108" y="388" width="96" height="200" rx="8" fill="#EDEFF2" stroke="#C9CED6" stroke-width="1"/>
+<path d="M1108 388L1204 588M1204 388L1108 588" stroke="#C9CED6" stroke-width="1"/>
+<rect x="1096.0" y="475.0" width="120" height="26" rx="13" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="1156.0" y="492.0" font-family="Inter, sans-serif" font-size="11" font-weight="500" fill="#8A929D" text-anchor="middle" letter-spacing="0.4">FRASCO 2</text>
+<rect x="640" y="148" width="62" height="130" rx="8" fill="#EDEFF2" stroke="#C9CED6" stroke-width="1"/>
+<path d="M640 148L702 278M702 148L640 278" stroke="#C9CED6" stroke-width="1"/>
+<rect x="611.0" y="200.0" width="120" height="26" rx="13" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="671.0" y="217.0" font-family="Inter, sans-serif" font-size="11" font-weight="500" fill="#8A929D" text-anchor="middle" letter-spacing="0.4">AMPOLLA</text>
+<rect x="880" y="528" width="60" height="20" rx="4" fill="#3F4753"/>
+<rect x="880" y="564" width="210" height="9" rx="4.5" fill="#EDEFF2"/>
+<rect x="880" y="578" width="210" height="9" rx="4.5" fill="#EDEFF2"/>
+<rect x="880" y="592" width="210" height="9" rx="4.5" fill="#EDEFF2"/>
+<rect x="880" y="606" width="168.0" height="9" rx="4.5" fill="#EDEFF2"/>
+<text x="880" y="636" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="1.1">LECTURA DE DATOS · MONO</text>
+</g>
+<g id="03 Ticker de vacunas">
+<text x="40" y="732" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#A8AFB9" text-anchor="start" letter-spacing="1">03</text>
+<text x="40" y="747" font-family="Inter, sans-serif" font-size="9.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="0.9">TICKER</text>
+<rect x="0" y="708" width="1440" height="52" rx="0" fill="#EDEFF2"/>
+<path d="M0 708H1440" stroke="#DCE0E6" stroke-width="1"/>
+<path d="M0 760H1440" stroke="#DCE0E6" stroke-width="1"/>
+<text x="100" y="739" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#8A929D" text-anchor="start" letter-spacing="1.4">BCG</text>
+<text x="162.2" y="739" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#8A929D" text-anchor="start" letter-spacing="1.4">HEPATITIS B</text>
+<text x="283.6" y="739" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#8A929D" text-anchor="start" letter-spacing="1.4">PENTAVALENTE</text>
+<text x="412.40000000000003" y="739" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#8A929D" text-anchor="start" letter-spacing="1.4">ROTAVIRUS</text>
+<text x="519.0" y="739" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#8A929D" text-anchor="start" letter-spacing="1.4">NEUMOCOCO</text>
+<text x="625.6" y="739" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#8A929D" text-anchor="start" letter-spacing="1.4">TRIPLE VIRAL</text>
+<text x="754.4000000000001" y="739" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#8A929D" text-anchor="start" letter-spacing="1.4">VARICELA</text>
+<text x="853.6000000000001" y="739" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#8A929D" text-anchor="start" letter-spacing="1.4">ANTIGRIPAL</text>
+<text x="967.6000000000001" y="739" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#8A929D" text-anchor="start" letter-spacing="1.4">VPH</text>
+<text x="1029.8000000000002" y="739" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#8A929D" text-anchor="start" letter-spacing="1.4">MENINGOCOCO</text>
+<text x="100" y="782" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="1.1">MARQUESINA HORIZONTAL EN LOOP</text>
+</g>
+<g id="04 Panel en perspectiva">
+<text x="40" y="830" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#A8AFB9" text-anchor="start" letter-spacing="1">04</text>
+<text x="40" y="845" font-family="Inter, sans-serif" font-size="9.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="0.9">PRODUCTO</text>
+<rect x="0" y="760" width="1440" height="700" rx="0" fill="#FFFFFF"/>
+<text x="720.0" y="856" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#A8AFB9" text-anchor="middle" letter-spacing="1.6">Tu panel, en vivo</text>
+<rect x="420.0" y="884" width="600" height="34" rx="4" fill="#3F4753"/>
+<rect x="510.0" y="928" width="420" height="34" rx="4" fill="#3F4753"/>
+<rect x="480.0" y="986" width="480" height="9" rx="4.5" fill="#EDEFF2"/>
+<rect x="480.0" y="1002" width="336.0" height="9" rx="4.5" fill="#EDEFF2"/>
+<rect x="180" y="1060" width="1080" height="340" rx="14" fill="#EDEFF2" stroke="#C9CED6" stroke-width="1"/>
+<path d="M180 1060L1260 1400M1260 1060L180 1400" stroke="#C9CED6" stroke-width="1"/>
+<rect x="660.0" y="1217.0" width="120" height="26" rx="13" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="720.0" y="1234.0" font-family="Inter, sans-serif" font-size="11" font-weight="500" fill="#8A929D" text-anchor="middle" letter-spacing="0.4">MOCKUP DEL PANEL · SE ENDEREZA AL SCROLLEAR</text>
+<text x="180" y="1424" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="1.1">TRANSFORMA CON EL SCROLL (rotateX 20° → 0°)</text>
+</g>
+<g id="05 Cómo funciona">
+<text x="40" y="1530" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#A8AFB9" text-anchor="start" letter-spacing="1">05</text>
+<text x="40" y="1545" font-family="Inter, sans-serif" font-size="9.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="0.9">PROCESO</text>
+<rect x="0" y="1460" width="1440" height="900" rx="0" fill="#EDEFF2"/>
+<rect x="0" y="1460" width="1440" height="900" rx="0" fill="#FAFBFC"/>
+<path d="M100 1532H156" stroke="#A8AFB9" stroke-width="2"/>
+<text x="100" y="1566" font-family="Inter, sans-serif" font-size="10.5" font-weight="600" fill="#A8AFB9" text-anchor="start" letter-spacing="1.6">CÓMO FUNCIONA</text>
+<rect x="100" y="1584" width="640" height="32" rx="4" fill="#3F4753"/>
+<rect x="100" y="1624" width="380" height="32" rx="4" fill="#3F4753"/>
+<rect x="100" y="1680" width="420" height="9" rx="4.5" fill="#EDEFF2"/>
+<rect x="290" y="1728" width="860" height="404" rx="20" fill="#EDEFF2" stroke="#C9CED6" stroke-width="1"/>
+<path d="M290 1728L1150 2132M1150 1728L290 2132" stroke="#C9CED6" stroke-width="1"/>
+<rect x="660.0" y="1917.0" width="120" height="26" rx="13" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="720.0" y="1934.0" font-family="Inter, sans-serif" font-size="11" font-weight="500" fill="#8A929D" text-anchor="middle" letter-spacing="0.4">REVELADO CON EL CURSOR · PAPEL → DIGITAL</text>
+<rect x="650" y="1860" width="140" height="140" rx="70" fill="None" stroke="#A8AFB9" stroke-width="1"/>
+<text x="660" y="2150" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="1.1">EL CURSOR REVELA EL CARNET DIGITAL DEBAJO DEL DE PAPEL</text>
+<rect x="100" y="2190" width="400" height="140" rx="14" fill="#EDEFF2" stroke="#C9CED6" stroke-width="1"/>
+<text x="126" y="2222" font-family="Inter, sans-serif" font-size="10" font-weight="600" fill="#8A929D" text-anchor="start" letter-spacing="1.4">01 · CARGA</text>
+<path d="M126 2238H474" stroke="#DCE0E6" stroke-width="1"/>
+<rect x="126" y="2256" width="150" height="15" rx="3" fill="#3F4753"/>
+<rect x="126" y="2286" width="348" height="9" rx="4.5" fill="#EDEFF2"/>
+<rect x="126" y="2300" width="191.4" height="9" rx="4.5" fill="#EDEFF2"/>
+<rect x="520" y="2190" width="400" height="140" rx="14" fill="#EDEFF2" stroke="#C9CED6" stroke-width="1"/>
+<text x="546" y="2222" font-family="Inter, sans-serif" font-size="10" font-weight="600" fill="#8A929D" text-anchor="start" letter-spacing="1.4">02 · ANÁLISIS</text>
+<path d="M546 2238H894" stroke="#DCE0E6" stroke-width="1"/>
+<rect x="546" y="2256" width="150" height="15" rx="3" fill="#3F4753"/>
+<rect x="546" y="2286" width="348" height="9" rx="4.5" fill="#EDEFF2"/>
+<rect x="546" y="2300" width="191.4" height="9" rx="4.5" fill="#EDEFF2"/>
+<rect x="940" y="2190" width="400" height="140" rx="14" fill="#EDEFF2" stroke="#C9CED6" stroke-width="1"/>
+<text x="966" y="2222" font-family="Inter, sans-serif" font-size="10" font-weight="600" fill="#8A929D" text-anchor="start" letter-spacing="1.4">03 · SEGUIMIENTO</text>
+<path d="M966 2238H1314" stroke="#DCE0E6" stroke-width="1"/>
+<rect x="966" y="2256" width="150" height="15" rx="3" fill="#3F4753"/>
+<rect x="966" y="2286" width="348" height="9" rx="4.5" fill="#EDEFF2"/>
+<rect x="966" y="2300" width="191.4" height="9" rx="4.5" fill="#EDEFF2"/>
+</g>
+<g id="06 Funciones">
+<text x="40" y="2430" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#A8AFB9" text-anchor="start" letter-spacing="1">06</text>
+<text x="40" y="2445" font-family="Inter, sans-serif" font-size="9.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="0.9">FUNCIONES</text>
+<rect x="0" y="2360" width="1440" height="660" rx="0" fill="#FAFBFC"/>
+<path d="M100 2420H156" stroke="#A8AFB9" stroke-width="2"/>
+<text x="100" y="2454" font-family="Inter, sans-serif" font-size="10.5" font-weight="600" fill="#A8AFB9" text-anchor="start" letter-spacing="1.6">FUNCIONES</text>
+<rect x="100" y="2472" width="560" height="32" rx="4" fill="#3F4753"/>
+<rect x="100" y="2550" width="400" height="200" rx="14" fill="#EDEFF2" stroke="#C9CED6" stroke-width="1"/>
+<rect x="124" y="2574" width="40" height="40" rx="10" fill="#B9BFC8"/>
+<rect x="124" y="2634" width="160" height="14" rx="3" fill="#3F4753"/>
+<rect x="124" y="2664" width="348" height="9" rx="4.5" fill="#EDEFF2"/>
+<rect x="124" y="2678" width="243.6" height="9" rx="4.5" fill="#EDEFF2"/>
+<rect x="124" y="2706" width="41.8" height="24" rx="12.0" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="144.9" y="2722.0" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#8A929D" text-anchor="middle" letter-spacing="0.6">TAG</text>
+<rect x="196" y="2706" width="41.8" height="24" rx="12.0" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="216.9" y="2722.0" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#8A929D" text-anchor="middle" letter-spacing="0.6">TAG</text>
+<rect x="520" y="2550" width="400" height="200" rx="14" fill="#EDEFF2" stroke="#C9CED6" stroke-width="1"/>
+<rect x="544" y="2574" width="40" height="40" rx="10" fill="#B9BFC8"/>
+<rect x="544" y="2634" width="160" height="14" rx="3" fill="#3F4753"/>
+<rect x="544" y="2664" width="348" height="9" rx="4.5" fill="#EDEFF2"/>
+<rect x="544" y="2678" width="243.6" height="9" rx="4.5" fill="#EDEFF2"/>
+<rect x="544" y="2706" width="41.8" height="24" rx="12.0" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="564.9" y="2722.0" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#8A929D" text-anchor="middle" letter-spacing="0.6">TAG</text>
+<rect x="616" y="2706" width="41.8" height="24" rx="12.0" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="636.9" y="2722.0" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#8A929D" text-anchor="middle" letter-spacing="0.6">TAG</text>
+<rect x="940" y="2550" width="400" height="200" rx="14" fill="#EDEFF2" stroke="#C9CED6" stroke-width="1"/>
+<rect x="964" y="2574" width="40" height="40" rx="10" fill="#B9BFC8"/>
+<rect x="964" y="2634" width="160" height="14" rx="3" fill="#3F4753"/>
+<rect x="964" y="2664" width="348" height="9" rx="4.5" fill="#EDEFF2"/>
+<rect x="964" y="2678" width="243.6" height="9" rx="4.5" fill="#EDEFF2"/>
+<rect x="964" y="2706" width="41.8" height="24" rx="12.0" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="984.9" y="2722.0" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#8A929D" text-anchor="middle" letter-spacing="0.6">TAG</text>
+<rect x="1036" y="2706" width="41.8" height="24" rx="12.0" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="1056.9" y="2722.0" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#8A929D" text-anchor="middle" letter-spacing="0.6">TAG</text>
+<rect x="100" y="2780" width="400" height="200" rx="14" fill="#EDEFF2" stroke="#C9CED6" stroke-width="1"/>
+<rect x="124" y="2804" width="40" height="40" rx="10" fill="#B9BFC8"/>
+<rect x="124" y="2864" width="160" height="14" rx="3" fill="#3F4753"/>
+<rect x="124" y="2894" width="348" height="9" rx="4.5" fill="#EDEFF2"/>
+<rect x="124" y="2908" width="243.6" height="9" rx="4.5" fill="#EDEFF2"/>
+<rect x="124" y="2936" width="41.8" height="24" rx="12.0" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="144.9" y="2952.0" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#8A929D" text-anchor="middle" letter-spacing="0.6">TAG</text>
+<rect x="196" y="2936" width="41.8" height="24" rx="12.0" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="216.9" y="2952.0" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#8A929D" text-anchor="middle" letter-spacing="0.6">TAG</text>
+<rect x="520" y="2780" width="400" height="200" rx="14" fill="#EDEFF2" stroke="#C9CED6" stroke-width="1"/>
+<rect x="544" y="2804" width="40" height="40" rx="10" fill="#B9BFC8"/>
+<rect x="544" y="2864" width="160" height="14" rx="3" fill="#3F4753"/>
+<rect x="544" y="2894" width="348" height="9" rx="4.5" fill="#EDEFF2"/>
+<rect x="544" y="2908" width="243.6" height="9" rx="4.5" fill="#EDEFF2"/>
+<rect x="544" y="2936" width="41.8" height="24" rx="12.0" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="564.9" y="2952.0" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#8A929D" text-anchor="middle" letter-spacing="0.6">TAG</text>
+<rect x="616" y="2936" width="41.8" height="24" rx="12.0" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="636.9" y="2952.0" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#8A929D" text-anchor="middle" letter-spacing="0.6">TAG</text>
+<rect x="940" y="2780" width="400" height="200" rx="14" fill="#EDEFF2" stroke="#C9CED6" stroke-width="1"/>
+<rect x="964" y="2804" width="40" height="40" rx="10" fill="#B9BFC8"/>
+<rect x="964" y="2864" width="160" height="14" rx="3" fill="#3F4753"/>
+<rect x="964" y="2894" width="348" height="9" rx="4.5" fill="#EDEFF2"/>
+<rect x="964" y="2908" width="243.6" height="9" rx="4.5" fill="#EDEFF2"/>
+<rect x="964" y="2936" width="41.8" height="24" rx="12.0" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="984.9" y="2952.0" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#8A929D" text-anchor="middle" letter-spacing="0.6">TAG</text>
+<rect x="1036" y="2936" width="41.8" height="24" rx="12.0" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="1056.9" y="2952.0" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#8A929D" text-anchor="middle" letter-spacing="0.6">TAG</text>
+<text x="100" y="3024" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="1.1">GRILLA 3 × 2 · TARJETA CON ÍCONO, TÍTULO, BAJADA Y ETIQUETAS</text>
+</g>
+<g id="07 Racha / progreso">
+<text x="40" y="3080" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#A8AFB9" text-anchor="start" letter-spacing="1">07</text>
+<text x="40" y="3095" font-family="Inter, sans-serif" font-size="9.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="0.9">ENGANCHE</text>
+<rect x="0" y="3020" width="1440" height="400" rx="0" fill="#FAFBFC"/>
+<rect x="100" y="3070" width="1240" height="300" rx="20" fill="#EDEFF2" stroke="#C9CED6" stroke-width="1"/>
+<rect x="150" y="3120" width="420" height="28" rx="4" fill="#3F4753"/>
+<rect x="150" y="3172" width="460" height="9" rx="4.5" fill="#EDEFF2"/>
+<rect x="150" y="3187" width="460" height="9" rx="4.5" fill="#EDEFF2"/>
+<rect x="150" y="3202" width="285.2" height="9" rx="4.5" fill="#EDEFF2"/>
+<rect x="150" y="3256" width="55.0" height="24" rx="12.0" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="177.5" y="3272.0" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#8A929D" text-anchor="middle" letter-spacing="0.6">LOGRO</text>
+<rect x="300" y="3256" width="55.0" height="24" rx="12.0" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="327.5" y="3272.0" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#8A929D" text-anchor="middle" letter-spacing="0.6">LOGRO</text>
+<rect x="450" y="3256" width="55.0" height="24" rx="12.0" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="477.5" y="3272.0" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#8A929D" text-anchor="middle" letter-spacing="0.6">LOGRO</text>
+<rect x="600" y="3256" width="55.0" height="24" rx="12.0" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="627.5" y="3272.0" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#8A929D" text-anchor="middle" letter-spacing="0.6">LOGRO</text>
+<text x="900" y="3172" font-family="Inter, sans-serif" font-size="54" font-weight="700" fill="#3F4753" text-anchor="start" letter-spacing="0">128</text>
+<text x="900" y="3198" font-family="Inter, sans-serif" font-size="10" font-weight="500" fill="#8A929D" text-anchor="start" letter-spacing="1.2">DÍAS SIN DOSIS ATRASADAS</text>
+<rect x="900" y="3222" width="340" height="10" rx="5" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<rect x="900" y="3222" width="272" height="10" rx="5" fill="#3F4753"/>
+<text x="900" y="3256" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="1.1">BARRA DE PROGRESO AL 80 %</text>
+</g>
+<g id="08 Cierre">
+<text x="40" y="3490" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#A8AFB9" text-anchor="start" letter-spacing="1">08</text>
+<text x="40" y="3505" font-family="Inter, sans-serif" font-size="9.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="0.9">CIERRE</text>
+<rect x="0" y="3420" width="1440" height="620" rx="0" fill="#EDEFF2"/>
+<path d="M0 3420H1440" stroke="#DCE0E6" stroke-width="1"/>
+<text x="720.0" y="3500" font-family="Inter, sans-serif" font-size="10.5" font-weight="600" fill="#A8AFB9" text-anchor="middle" letter-spacing="1.6">EMPEZÁ HOY · SON SEIS MINUTOS</text>
+<rect x="440.0" y="3530" width="560" height="46" rx="4" fill="#3F4753"/>
+<rect x="550.0" y="3586" width="340" height="46" rx="4" fill="#3F4753"/>
+<rect x="490.0" y="3664" width="460" height="9" rx="4.5" fill="#EDEFF2"/>
+<rect x="490.0" y="3680" width="345.0" height="9" rx="4.5" fill="#EDEFF2"/>
+<rect x="490.0" y="3730" width="210" height="48" rx="24.0" fill="#3F4753"/>
+<text x="595.0" y="3758.5" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.2">Crear mi cuenta</text>
+<rect x="730.0" y="3730" width="190" height="48" rx="24.0" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="825.0" y="3758.5" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#3F4753" text-anchor="middle" letter-spacing="0.2">Ya tengo cuenta</text>
+<path d="M160 3872H1280" stroke="#C9CED6" stroke-width="2"/>
+<circle cx="160.0" cy="3872" r="5" fill="#3F4753"/>
+<rect x="120.0" y="3840" width="80" height="8" rx="4.0" fill="#EDEFF2"/>
+<rect x="135.0" y="3892" width="50" height="7" rx="3.5" fill="#EDEFF2"/>
+<circle cx="384.0" cy="3872" r="5" fill="#3F4753"/>
+<rect x="344.0" y="3840" width="80" height="8" rx="4.0" fill="#EDEFF2"/>
+<rect x="359.0" y="3892" width="50" height="7" rx="3.5" fill="#EDEFF2"/>
+<circle cx="608.0" cy="3872" r="5" fill="#3F4753"/>
+<rect x="568.0" y="3840" width="80" height="8" rx="4.0" fill="#EDEFF2"/>
+<rect x="583.0" y="3892" width="50" height="7" rx="3.5" fill="#EDEFF2"/>
+<circle cx="832.0" cy="3872" r="5" fill="#3F4753"/>
+<rect x="792.0" y="3840" width="80" height="8" rx="4.0" fill="#EDEFF2"/>
+<rect x="807.0" y="3892" width="50" height="7" rx="3.5" fill="#EDEFF2"/>
+<circle cx="1056.0" cy="3872" r="5" fill="#3F4753"/>
+<rect x="1016.0" y="3840" width="80" height="8" rx="4.0" fill="#EDEFF2"/>
+<rect x="1031.0" y="3892" width="50" height="7" rx="3.5" fill="#EDEFF2"/>
+<circle cx="1280.0" cy="3872" r="5" fill="#3F4753"/>
+<rect x="1240.0" y="3840" width="80" height="8" rx="4.0" fill="#EDEFF2"/>
+<rect x="1255.0" y="3892" width="50" height="7" rx="3.5" fill="#EDEFF2"/>
+<text x="160" y="3932" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="1.1">EJE DE VIDA · 6 HITOS DE VACUNACIÓN</text>
+</g>
+<g id="09 Pie">
+<text x="40" y="4080" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#A8AFB9" text-anchor="start" letter-spacing="1">09</text>
+<text x="40" y="4095" font-family="Inter, sans-serif" font-size="9.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="0.9">PIE</text>
+<rect x="0" y="4040" width="1440" height="120" rx="0" fill="#FFFFFF"/>
+<path d="M0 4040H1440" stroke="#DCE0E6" stroke-width="1"/>
+<rect x="100" y="4084" width="24" height="24" rx="7" fill="#B9BFC8"/>
+<text x="134" y="4101" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#3F4753" text-anchor="start" letter-spacing="0">TuVacuna</text>
+<rect x="880" y="4082" width="460" height="9" rx="4.5" fill="#EDEFF2"/>
+<rect x="880" y="4096" width="368.0" height="9" rx="4.5" fill="#EDEFF2"/>
+</g>
+</svg>

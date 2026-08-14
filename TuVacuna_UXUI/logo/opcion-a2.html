@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TuVacuna — Marca · A2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --abyss:#061318; --deep:#0A1D24; --deep-2:#0E262F;
+  --celeste:#3BB8E8; --celeste-lt:#7FD6F5; --celeste-dk:#1B8FC2;
+  --vital:#3ED9A4; --vital-dk:#0F9E72;
+  --mist:#EEF4F7; --surface:#FFF; --line:#DBE6ED; --line-2:#EAF1F5;
+  --text:#0C2430; --muted:#5C7686; --on-dark:#E6F2F8; --on-dark-mut:#8BADBE;
+  --f:'Inter Tight',sans-serif; --f-m:'JetBrains Mono',monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--f);background:var(--mist);color:var(--text);-webkit-font-smoothing:antialiased}
+h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.035em;line-height:1.05}
+p{margin:0} svg{display:block} a{color:inherit}
+.mono{font-family:var(--f-m);font-size:10px;letter-spacing:.16em;text-transform:uppercase}
+.wrap{max-width:1080px;margin:0 auto;padding:0 40px}
+.sec{padding:72px 0;border-bottom:1px solid var(--line)}
+.sec:last-child{border-bottom:none}
+.kick{font-family:var(--f-m);font-size:10px;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--celeste-dk);margin-bottom:16px}
+.sec h2{font-size:30px;margin-bottom:12px}
+.sec .lead{color:var(--muted);font-size:16px;line-height:1.6;max-width:620px}
+.routes{background:var(--deep);padding:11px 0}
+.routes .in{max-width:1080px;margin:0 auto;padding:0 40px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.routes .mono{color:#5E8296;margin-right:6px}
+.routes a{font-family:var(--f-m);font-size:9px;letter-spacing:.12em;text-transform:uppercase;
+  padding:6px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.18);color:#9EC0CE;text-decoration:none}
+.routes a.on{background:#fff;border-color:#fff;color:var(--abyss)}
+.lock{display:inline-flex;align-items:center;gap:14px}
+.lock .wm{font-weight:600;letter-spacing:-.045em;line-height:1}
+.lock.on-dark .wm{color:#fff} .lock.on-light .wm{color:var(--abyss)}
+.hero{background:var(--abyss);position:relative;overflow:hidden;padding:96px 0 84px}
+.hero .grat{position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.026) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.026) 1px,transparent 1px);background-size:88px 88px}
+.hero .in{position:relative;z-index:2;text-align:center}
+.hero .mono{color:var(--celeste);margin-bottom:38px}
+.hero .cap{color:var(--on-dark-mut);font-size:15px;margin-top:34px}
+.grid{display:grid;gap:18px;margin-top:36px}
+.g2{grid-template-columns:1fr 1fr} .g3{grid-template-columns:repeat(3,1fr)}
+.tile{border-radius:18px;padding:34px;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;gap:20px;min-height:190px;position:relative;overflow:hidden}
+.tile .mono{position:absolute;top:16px;left:18px;font-size:9px;letter-spacing:.14em}
+.t-dark{background:var(--abyss)} .t-dark .mono{color:#5E8296}
+.t-deep{background:var(--deep-2)} .t-deep .mono{color:#5E8296}
+.t-light{background:var(--surface);border:1px solid var(--line)} .t-light .mono{color:var(--muted)}
+.t-cel{background:var(--celeste)} .t-cel .mono{color:rgba(6,19,24,.5)}
+.build{display:grid;grid-template-columns:340px 1fr;gap:44px;align-items:center;margin-top:36px}
+.build-box{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:28px;
+  display:flex;align-items:center;justify-content:center}
+.notes{padding:0;margin:0}
+.notes li{list-style:none;display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line-2);
+  font-size:14.5px;line-height:1.55}
+.notes li:last-child{border-bottom:none}
+.notes b{font-family:var(--f-m);font-size:10px;letter-spacing:.12em;color:var(--celeste-dk);
+  flex-shrink:0;width:30px;padding-top:3px}
+.notes span{color:var(--muted)} .notes strong{color:var(--text);font-weight:600}
+.sizes{display:flex;align-items:flex-end;gap:40px;flex-wrap:wrap;background:var(--abyss);
+  border-radius:18px;padding:40px;margin-top:36px}
+.size-i{display:flex;flex-direction:column;align-items:center;gap:14px}
+.size-i .mono{color:#5E8296;font-size:9px}
+.pal{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:32px}
+.sw{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--surface)}
+.sw .c{height:88px} .sw .m{padding:13px 15px}
+.sw .n{font-size:13.5px;font-weight:600}
+.sw .h{font-family:var(--f-m);font-size:10.5px;color:var(--muted);margin-top:3px;letter-spacing:.04em}
+.dont{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:32px}
+.d-i{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px;
+  display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center}
+.d-i .box{height:78px;display:flex;align-items:center;justify-content:center;width:100%}
+.d-i .lbl{font-size:12.5px;color:var(--muted);line-height:1.45}
+.d-i .x{width:19px;height:19px;border-radius:50%;background:#FBEAEA;color:#C4342C;
+  display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex-shrink:0}
+.d-hd{display:flex;align-items:center;gap:9px;justify-content:center}
+.clear{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:44px;
+  margin-top:36px;display:flex;justify-content:center}
+/* antes / después */
+.ab{display:grid;grid-template-columns:1fr 1fr;border-radius:20px;overflow:hidden;margin-top:36px}
+.ab>div{padding:52px 34px;display:flex;flex-direction:column;align-items:center;gap:24px;text-align:center}
+.ab .old{background:var(--deep-2)} .ab .new{background:var(--abyss)}
+.ab .rt{font-family:var(--f-m);font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--celeste)}
+.ab .nm{color:#fff;font-size:18px;font-weight:600;letter-spacing:-.03em}
+.ab .ds{color:var(--on-dark-mut);font-size:13.5px;line-height:1.6;max-width:300px;margin-top:8px}
+.ab .tag{font-family:var(--f-m);font-size:9px;letter-spacing:.14em;text-transform:uppercase;
+  padding:5px 12px;border-radius:999px}
+.ab .tag.no{background:rgba(255,107,107,.14);color:#FF8A8A}
+.ab .tag.si{background:rgba(62,217,164,.15);color:var(--vital)}
+@media (max-width:900px){
+  .wrap,.routes .in{padding:0 22px}
+  .g3,.pal,.dont{grid-template-columns:1fr 1fr}
+  .build{grid-template-columns:1fr;gap:28px}
+  .sec h2{font-size:24px} .sizes{gap:26px;padding:28px}
+}
+@media (max-width:560px){ .g2,.g3,.pal,.dont,.ab{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+
+<!-- ══════════ MARCA · A2 ══════════ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <linearGradient id="lg-a2" x1="6" y1="38" x2="38" y2="6" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#3BB8E8"/><stop offset=".55" stop-color="#7FD6F5"/><stop offset="1" stop-color="#3ED9A4"/>
+  </linearGradient>
+  <clipPath id="cp-a2"><rect x="17.6" y="16.9" width="8.8" height="13.6" rx="2.6"/></clipPath>
+
+  <!-- completa -->
+  <symbol id="mka2" viewBox="0 0 44 44">
+    <g stroke="currentColor" fill="none" opacity=".26" stroke-width="1.4" stroke-linecap="round">
+      <path d="M22 1.4v3M22 39.6v3M1.4 22h3M39.6 22h3"/>
+    </g>
+    <circle cx="22" cy="22" r="16.5" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".2"/>
+    <circle cx="22" cy="22" r="16.5" fill="none" stroke="url(#lg-a2)" stroke-width="3"
+            stroke-linecap="round" stroke-dasharray="80.63 103.67" transform="rotate(-90 22 22)"/>
+    <rect x="19.2" y="12.9" width="5.6" height="3.7" rx="1.1" fill="currentColor"/>
+    <rect x="17.6" y="16.9" width="8.8" height="13.6" rx="2.6" fill="currentColor" opacity=".3"/>
+    <g clip-path="url(#cp-a2)"><rect x="17.6" y="23.4" width="8.8" height="7.2" fill="url(#lg-a2)"/></g>
+    <rect x="17.6" y="16.9" width="8.8" height="13.6" rx="2.6" fill="none"
+          stroke="currentColor" stroke-width="1.5"/>
+  </symbol>
+
+  <!-- compacta: sin retícula, frasco sólido, arco más grueso -->
+  <symbol id="mka2-s" viewBox="0 0 44 44">
+    <circle cx="22" cy="22" r="16.5" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".2"/>
+    <circle cx="22" cy="22" r="16.5" fill="none" stroke="url(#lg-a2)" stroke-width="4.2"
+            stroke-linecap="round" stroke-dasharray="80.63 103.67" transform="rotate(-90 22 22)"/>
+    <rect x="18.9" y="12.4" width="6.2" height="4.2" rx="1.2" fill="currentColor"/>
+    <rect x="17.1" y="16.9" width="9.8" height="14" rx="2.9" fill="currentColor"/>
+  </symbol>
+
+  <!-- monocromo -->
+  <symbol id="mka2-mono" viewBox="0 0 44 44">
+    <g stroke="currentColor" fill="none" opacity=".4" stroke-width="1.4" stroke-linecap="round">
+      <path d="M22 1.4v3M22 39.6v3M1.4 22h3M39.6 22h3"/>
+    </g>
+    <circle cx="22" cy="22" r="16.5" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".28"/>
+    <circle cx="22" cy="22" r="16.5" fill="none" stroke="currentColor" stroke-width="3"
+            stroke-linecap="round" stroke-dasharray="80.63 103.67" transform="rotate(-90 22 22)"/>
+    <rect x="19.2" y="12.9" width="5.6" height="3.7" rx="1.1" fill="currentColor"/>
+    <rect x="17.6" y="16.9" width="8.8" height="13.6" rx="2.6" fill="currentColor" opacity=".3"/>
+    <g clip-path="url(#cp-a2)"><rect x="17.6" y="23.4" width="8.8" height="7.2" fill="currentColor"/></g>
+    <rect x="17.6" y="16.9" width="8.8" height="13.6" rx="2.6" fill="none"
+          stroke="currentColor" stroke-width="1.5"/>
+  </symbol>
+
+  <!-- ícono de app -->
+  <symbol id="mka2-box" viewBox="0 0 44 44">
+    <rect width="44" height="44" rx="12" fill="#061318"/>
+    <g transform="translate(22 22) scale(.78) translate(-22 -22)" color="#fff">
+      <circle cx="22" cy="22" r="16.5" fill="none" stroke="#fff" stroke-width="1.4" opacity=".2"/>
+      <circle cx="22" cy="22" r="16.5" fill="none" stroke="url(#lg-a2)" stroke-width="3.8"
+              stroke-linecap="round" stroke-dasharray="80.63 103.67" transform="rotate(-90 22 22)"/>
+      <rect x="19.2" y="12.9" width="5.6" height="3.7" rx="1.1" fill="#fff"/>
+      <rect x="17.6" y="16.9" width="8.8" height="13.6" rx="2.6" fill="#fff" opacity=".3"/>
+      <g clip-path="url(#cp-a2)"><rect x="17.6" y="23.4" width="8.8" height="7.2" fill="url(#lg-a2)"/></g>
+      <rect x="17.6" y="16.9" width="8.8" height="13.6" rx="2.6" fill="none" stroke="#fff" stroke-width="1.6"/>
+    </g>
+  </symbol>
+
+  <!-- la A original, para comparar -->
+  <symbol id="mka1" viewBox="0 0 44 44">
+    <g stroke="currentColor" fill="none" opacity=".28" stroke-width="1.4" stroke-linecap="round">
+      <path d="M22 1.6v3.4M22 39v3.4M1.6 22h3.4M39 22h3.4"/></g>
+    <circle cx="22" cy="22" r="15" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".22"/>
+    <circle cx="22" cy="22" r="15" fill="none" stroke="url(#lg-a2)" stroke-width="3.4"
+            stroke-linecap="round" stroke-dasharray="73.3 94.2" transform="rotate(-90 22 22)"/>
+    <circle cx="22" cy="22" r="6.4" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".45"/>
+    <circle cx="22" cy="22" r="2.5" fill="currentColor"/>
+  </symbol>
+</defs></svg>
+
+<div class="routes"><div class="in">
+  <span class="mono">Rutas</span>
+  <a href="index.html">A · Frasco</a>
+  <a href="opcion-a2.html" class="on">A2 · Frasco legible</a>
+  <a href="opcion-b.html">B · La V</a>
+  <a href="opcion-c.html">C · Calendario</a>
+  <a href="opcion-d.html">D · Gota</a>
+  <a href="opcion-e.html">E · Grupo</a>
+  <a href="opcion-f.html">F · La u</a>
+  <a href="evolucion.html">★ Evolución · frasco</a>
+  <a href="evolucion-jeringa.html">★ Evolución · jeringa</a>
+  <a href="contenedor.html">◆ El contenedor</a>
+</div></div>
+
+<div class="hero">
+  <div class="grat"></div>
+  <div class="wrap in">
+    <div class="mono">A2 · El frasco, ahora visible</div>
+    <div class="lock on-dark" style="gap:20px">
+      <svg style="width:76px;height:76px;color:#fff"><use href="#mka2"/></svg>
+      <span class="wm" style="font-size:62px">TuVacuna</span>
+    </div>
+    <p class="cap">Una vacuna, y alrededor cuánto llevás cumplido.</p>
+  </div>
+</div>
+
+<!-- ══════════ POR QUÉ ══════════ -->
+<div class="wrap"><div class="sec">
+  <div class="kick">Por qué esta versión</div>
+  <h2>La A funcionaba, pero pedía que se la explicaran.</h2>
+  <p class="lead">Un frasco visto desde arriba son círculos concéntricos. Es una idea elegante, y el arco de cobertura la sostiene bien — pero <strong style="color:var(--text)">nadie la lee sin que se la cuenten</strong>. A primera vista pasaba por diana, por indicador de carga o por botón de grabar. Un logo no debería necesitar nota al pie.</p>
+  <p class="lead" style="margin-top:16px">A2 conserva todo el sistema de la A —el arco de 280°, la retícula, el degradado celeste → vital, el aire de instrumento— y cambia una sola cosa: el centro. En lugar de anillos ambiguos va el <strong style="color:var(--text)">frasco de perfil</strong>, que es la silueta que cualquiera reconoce como vacuna sin pensarlo.</p>
+
+  <div class="ab">
+    <div class="old">
+      <span class="rt">Antes · A</span>
+      <svg style="width:66px;height:66px;color:#fff"><use href="#mka1"/></svg>
+      <span class="tag no">Hay que explicarla</span>
+      <div><div class="nm">Frasco desde arriba</div>
+        <p class="ds">Concepto fuerte, lectura lenta. El significado vive en la explicación, no en la forma.</p></div>
+    </div>
+    <div class="new">
+      <span class="rt">Ahora · A2</span>
+      <svg style="width:66px;height:66px;color:#fff"><use href="#mka2"/></svg>
+      <span class="tag si">Se lee sola</span>
+      <div><div class="nm">Frasco de perfil, dentro del arco</div>
+        <p class="ds">Mismo sistema, misma paleta, mismo aire. La diferencia es que ahora se entiende en el primer segundo.</p></div>
+    </div>
+  </div>
+</div></div>
+
+<!-- ══════════ CONSTRUCCIÓN ══════════ -->
+<div class="wrap"><div class="sec">
+  <div class="kick">Construcción</div>
+  <h2>Dos elementos, una sola frase.</h2>
+  <p class="lead">El frasco dice <em>qué</em>. El arco dice <em>cuánto</em>. Juntos dicen exactamente lo que hace la app: llevar la cuenta de tus vacunas.</p>
+
+  <div class="build">
+    <div class="build-box">
+      <svg viewBox="0 0 220 220" style="width:100%;height:auto">
+        <defs><pattern id="pga2" width="20" height="20" patternUnits="userSpaceOnUse">
+          <path d="M20 0H0v20" fill="none" stroke="#EAF1F5" stroke-width="1"/></pattern>
+          <linearGradient id="lg-biga2" x1="30" y1="190" x2="190" y2="30" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#3BB8E8"/><stop offset=".55" stop-color="#7FD6F5"/><stop offset="1" stop-color="#3ED9A4"/>
+          </linearGradient>
+          <clipPath id="cp-biga2"><rect x="88" y="84.5" width="44" height="68" rx="13"/></clipPath></defs>
+        <rect width="220" height="220" fill="url(#pga2)"/>
+        <g stroke="#DBE6ED" stroke-width="1" stroke-dasharray="3 4" fill="none">
+          <circle cx="110" cy="110" r="82.5"/><path d="M0 110h220M110 0v220"/>
+        </g>
+        <circle cx="110" cy="110" r="82.5" fill="none" stroke="#0C2430" stroke-width="5.5" opacity=".2"/>
+        <circle cx="110" cy="110" r="82.5" fill="none" stroke="url(#lg-biga2)" stroke-width="15"
+                stroke-linecap="round" stroke-dasharray="403.2 518.4" transform="rotate(-90 110 110)"/>
+        <rect x="96" y="64.5" width="28" height="18.5" rx="5.5" fill="#0C2430"/>
+        <rect x="88" y="84.5" width="44" height="68" rx="13" fill="#0C2430" opacity=".22"/>
+        <g clip-path="url(#cp-biga2)"><rect x="88" y="117" width="44" height="36" fill="url(#lg-biga2)"/></g>
+        <rect x="88" y="84.5" width="44" height="68" rx="13" fill="none" stroke="#0C2430" stroke-width="7.5"/>
+        <g font-family="JetBrains Mono" font-size="9" fill="#5C7686" letter-spacing="1">
+          <text x="150" y="46">280°</text><text x="136" y="122">enrase</text>
+        </g>
+      </svg>
+    </div>
+    <ul class="notes">
+      <li><b>01</b><span><strong>El arco sigue siendo la cobertura.</strong> 280° exactos, el mismo dato que el anillo del panel. La marca y la métrica central del producto siguen siendo la misma forma.</span></li>
+      <li><b>02</b><span><strong>El frasco, de perfil y completo.</strong> Cuerpo, hombro y tapa a presión. Es la silueta que se reconoce sin explicación, incluso recortada.</span></li>
+      <li><b>03</b><span><strong>Vidrio traslúcido, líquido opaco.</strong> El cuerpo va al 30 % y el contenido lleno: la dosis pesa más que el envase, igual que en el producto.</span></li>
+      <li><b>04</b><span><strong>La retícula se queda.</strong> Cuatro marcas a 90°, el gesto de instrumento que le daba carácter a la A. Es lo que evita que sea un ícono de app cualquiera.</span></li>
+    </ul>
+  </div>
+</div></div>
+
+<!-- ══════════ VARIANTES ══════════ -->
+<div class="wrap"><div class="sec">
+  <div class="kick">Variantes</div>
+  <h2>Cuatro configuraciones.</h2>
+  <div class="grid g2">
+    <div class="tile t-dark"><span class="mono">Horizontal · principal</span>
+      <div class="lock on-dark">
+        <svg style="width:38px;height:38px;color:#fff"><use href="#mka2"/></svg>
+        <span class="wm" style="font-size:31px">TuVacuna</span></div>
+    </div>
+    <div class="tile t-light"><span class="mono">Horizontal · fondo claro</span>
+      <div class="lock on-light">
+        <svg style="width:38px;height:38px;color:var(--abyss)"><use href="#mka2"/></svg>
+        <span class="wm" style="font-size:31px">TuVacuna</span></div>
+    </div>
+  </div>
+  <div class="grid g3">
+    <div class="tile t-deep"><span class="mono">Apilada</span>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:15px">
+        <svg style="width:54px;height:54px;color:#fff"><use href="#mka2"/></svg>
+        <span style="font-size:25px;color:#fff;font-weight:600;letter-spacing:-.045em">TuVacuna</span></div>
+    </div>
+    <div class="tile t-light"><span class="mono">Ícono de app</span>
+      <svg style="width:66px;height:66px"><use href="#mka2-box"/></svg></div>
+    <div class="tile t-cel"><span class="mono">Monocromo</span>
+      <svg style="width:62px;height:62px;color:var(--abyss)"><use href="#mka2-mono"/></svg></div>
+  </div>
+</div></div>
+
+<!-- ══════════ ESCALA ══════════ -->
+<div class="wrap"><div class="sec">
+  <div class="kick">Escala</div>
+  <h2>Y encima se lee mejor que la A a tamaño chico.</h2>
+  <p class="lead">Los anillos concéntricos de la A se fundían entre sí al reducir. Una silueta llena no: debajo de 24 px el frasco pasa a sólido, se va la retícula y el arco engrosa. Sigue diciendo "vacuna" a 16 px.</p>
+  <div class="sizes">
+    <div class="size-i"><svg style="width:64px;height:64px;color:#fff"><use href="#mka2"/></svg><span class="mono">64 · completa</span></div>
+    <div class="size-i"><svg style="width:40px;height:40px;color:#fff"><use href="#mka2"/></svg><span class="mono">40 · completa</span></div>
+    <div class="size-i"><svg style="width:32px;height:32px;color:#fff"><use href="#mka2"/></svg><span class="mono">32 · completa</span></div>
+    <div class="size-i"><svg style="width:24px;height:24px;color:#fff"><use href="#mka2-s"/></svg><span class="mono">24 · compacta</span></div>
+    <div class="size-i"><svg style="width:16px;height:16px;color:#fff"><use href="#mka2-s"/></svg><span class="mono">16 · compacta</span></div>
+  </div>
+</div></div>
+
+<!-- ══════════ AIRE ══════════ -->
+<div class="wrap"><div class="sec">
+  <div class="kick">Área de resguardo</div>
+  <h2>El ancho del frasco.</h2>
+  <p class="lead">En la marca de 44 px el frasco mide 8,8 px de ancho: ese es el aire mínimo alrededor del anillo.</p>
+  <div class="clear">
+    <svg viewBox="0 0 300 116" style="width:100%;max-width:520px;height:auto">
+      <rect x="1" y="1" width="298" height="114" fill="none" stroke="#DBE6ED" stroke-width="1" stroke-dasharray="4 4" rx="6"/>
+      <rect x="25" y="25" width="250" height="66" fill="#F5F9FB" stroke="#3BB8E8" stroke-width="1" stroke-dasharray="3 3" rx="4"/>
+      <g transform="translate(41 34)">
+        <svg x="0" y="0" width="48" height="48" viewBox="0 0 44 44" style="color:#0C2430" overflow="visible"><use href="#mka2"/></svg>
+        <text x="60" y="34" font-family="Inter Tight" font-size="27" font-weight="600"
+              letter-spacing="-1.2" fill="#0C2430">TuVacuna</text>
+      </g>
+      <g font-family="JetBrains Mono" font-size="8" fill="#5C7686" letter-spacing="1">
+        <text x="150" y="17" text-anchor="middle">AIRE = ANCHO DEL FRASCO</text>
+        <text x="13" y="62" text-anchor="middle">a</text>
+      </g>
+      <g stroke="#3BB8E8" stroke-width="1"><path d="M150 20v5M25 58h-12"/></g>
+    </svg>
+  </div>
+</div></div>
+
+<!-- ══════════ COLOR ══════════ -->
+<div class="wrap"><div class="sec">
+  <div class="kick">Color</div>
+  <h2>Idéntica a la A.</h2>
+  <p class="lead" style="margin-bottom:0">No cambia nada del sistema: si ya te gustaba la paleta, sigue intacta.</p>
+  <div class="pal">
+    <div class="sw"><div class="c" style="background:#061318"></div><div class="m"><div class="n">Abismo</div><div class="h">#061318</div></div></div>
+    <div class="sw"><div class="c" style="background:#3BB8E8"></div><div class="m"><div class="n">Celeste</div><div class="h">#3BB8E8</div></div></div>
+    <div class="sw"><div class="c" style="background:#7FD6F5"></div><div class="m"><div class="n">Celeste claro</div><div class="h">#7FD6F5</div></div></div>
+    <div class="sw"><div class="c" style="background:#3ED9A4"></div><div class="m"><div class="n">Vital</div><div class="h">#3ED9A4</div></div></div>
+  </div>
+</div></div>
+
+<!-- ══════════ USOS INCORRECTOS ══════════ -->
+<div class="wrap"><div class="sec">
+  <div class="kick">Usos incorrectos</div>
+  <h2>Qué rompe la marca.</h2>
+  <div class="dont">
+    <div class="d-i">
+      <div class="box"><svg style="width:56px;height:56px;color:#0C2430;transform:rotate(22deg)"><use href="#mka2"/></svg></div>
+      <div class="d-hd"><span class="x">✕</span><span class="lbl">No rotarla. El frasco va de pie.</span></div>
+    </div>
+    <div class="d-i">
+      <div class="box"><svg style="width:54px;height:54px;color:#0C2430;transform:scaleX(1.5)"><use href="#mka2"/></svg></div>
+      <div class="d-hd"><span class="x">✕</span><span class="lbl">No deformarla. El anillo es circular.</span></div>
+    </div>
+    <div class="d-i">
+      <div class="box"><svg viewBox="0 0 44 44" style="width:56px;height:56px;color:#0C2430">
+        <circle cx="22" cy="22" r="16.5" fill="none" stroke="url(#lg-a2)" stroke-width="3"
+                stroke-linecap="round" transform="rotate(-90 22 22)"/>
+        <rect x="19.2" y="12.9" width="5.6" height="3.7" rx="1.1" fill="currentColor"/>
+        <rect x="17.6" y="16.9" width="8.8" height="13.6" rx="2.6" fill="currentColor" opacity=".3"/>
+        <g clip-path="url(#cp-a2)"><rect x="17.6" y="23.4" width="8.8" height="7.2" fill="url(#lg-a2)"/></g>
+        <rect x="17.6" y="16.9" width="8.8" height="13.6" rx="2.6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      </svg></div>
+      <div class="d-hd"><span class="x">✕</span><span class="lbl">No cerrar el arco. La cobertura nunca es 100 %.</span></div>
+    </div>
+    <div class="d-i">
+      <div class="box" style="background:#E9F0F3;border-radius:10px">
+        <svg style="width:56px;height:56px;color:#B9C9D2"><use href="#mka2-mono"/></svg></div>
+      <div class="d-hd"><span class="x">✕</span><span class="lbl">No sobre fondos de bajo contraste.</span></div>
+    </div>
+  </div>
+</div></div>
+
+<div style="background:var(--abyss);padding:80px 0">
+  <div class="wrap" style="text-align:center">
+    <div class="lock on-dark" style="gap:16px">
+      <svg style="width:46px;height:46px;color:#fff"><use href="#mka2"/></svg>
+      <span class="wm" style="font-size:38px">TuVacuna</span>
+    </div>
+    <p class="mono" style="color:#5E8296;margin-top:28px">Inter Tight 600 · tracking −0.045em</p>
+  </div>
+</div>
+
+</body>
+</html>

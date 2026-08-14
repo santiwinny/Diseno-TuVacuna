@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TuVacuna — Wireframes</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,sans-serif;background:#F1F3F6;color:#3F4753}
+.top{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid #DCE0E6;
+  padding:16px 32px;display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.top h1{margin:0;font-size:17px;font-weight:700;letter-spacing:-.02em}
+.top .n{font-size:12.5px;color:#8A929D}
+.top a{font-size:11.5px;font-weight:600;color:#3F4753;text-decoration:none;
+  border:1px solid #C9CED6;padding:6px 13px;border-radius:99px;background:#fff}
+.top a:hover{background:#F1F3F6}
+.top a.off{opacity:.4;pointer-events:none}
+.wrap{padding:34px}
+.card{background:#fff;border:1px solid #DCE0E6;border-radius:14px;overflow:hidden;
+  max-width:1440px;margin:0 auto;box-shadow:0 1px 3px rgba(63,71,83,.06)}
+.card .hd{padding:14px 20px;border-bottom:1px solid #DCE0E6;display:flex;
+  justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.card .hd b{font-size:14px}
+.card .hd span{font-size:11.5px;color:#8A929D}
+.card img{display:block;width:100%;height:auto}
+.help{max-width:1440px;margin:0 auto 22px;background:#fff;border:1px solid #DCE0E6;
+  border-radius:14px;padding:20px 24px}
+.help h2{margin:0 0 10px;font-size:14px}
+.help ol{margin:0;padding-left:20px;font-size:13.5px;line-height:1.75;color:#5C6470}
+.help code{background:#F1F3F6;padding:2px 6px;border-radius:4px;font-size:12.5px}
+</style>
+</head>
+<body>
+<div class="top">
+  <h1>TuVacuna · Wireframes</h1>
+  <span class="n">Desktop 1440 · escala de grises</span>
+  <a href="01-inicio.svg" download>01 Inicio ↓</a>
+  <a href="04-panel.svg" download>04 Panel ↓</a>
+  <a href="#" class="off">02 Ingresar</a>
+  <a href="#" class="off">03 Registro</a>
+  <a href="#" class="off">05 Carnet</a>
+  <a href="#" class="off">06 Calendario</a>
+  <a href="#" class="off">07 Centros</a>
+  <a href="#" class="off">08 Médico</a>
+</div>
+
+<div class="wrap">
+  <div class="help">
+    <h2>Cómo llevarlo a Figma</h2>
+    <ol>
+      <li>Descargá el <code>.svg</code> con el botón de arriba.</li>
+      <li>En Figma, arrastrá el archivo al canvas (o <code>Ctrl+Shift+K</code>).</li>
+      <li>Llega como un grupo con las <b>9 secciones ya nombradas</b> como capas, y los textos <b>editables</b>.</li>
+      <li>Seleccionalo y usá <code>Ctrl+Alt+G</code> para convertirlo en Frame si querés armar prototipo encima.</li>
+    </ol>
+    <p style="margin:14px 0 0;font-size:13px;line-height:1.6;color:#5C6470">
+      <b>Sobre los tamaños:</b> las pantallas de app van a <b>1440 × 1024</b>, el preset Desktop de Figma,
+      y entran completas en un frame. El <b>Inicio</b> es una landing con scroll, así que es más alto
+      (1440 × 4160) — eso es normal: no cabe en un viewport porque no está pensada para caber.
+      Si la querés como frame de 1024, hay que cortarla en secciones.
+    </p>
+  </div>
+
+  <div class="card">
+    <div class="hd"><b>01 · Inicio</b><span>1440 × 4160 px · 9 secciones</span></div>
+    <img src="01-inicio.svg" alt="Wireframe de la pantalla de inicio">
+  </div>
+
+  <div class="card" style="margin-top:34px">
+    <div class="hd"><b>04 · Panel</b><span>1440 × 1024 px · 8 secciones · app con sesión iniciada</span></div>
+    <img src="04-panel.svg" alt="Wireframe del panel">
+  </div>
+</div>
+</body>
+</html>

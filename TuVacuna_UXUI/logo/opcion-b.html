@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TuVacuna — Marca · Opción B</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --abyss:#061318; --deep:#0A1D24; --deep-2:#0E262F;
+  --celeste:#3BB8E8; --celeste-lt:#7FD6F5; --celeste-dk:#1B8FC2;
+  --vital:#3ED9A4; --vital-dk:#0F9E72;
+  --mist:#EEF4F7; --surface:#FFF; --line:#DBE6ED; --line-2:#EAF1F5;
+  --text:#0C2430; --muted:#5C7686; --on-dark:#E6F2F8; --on-dark-mut:#8BADBE;
+  --f:'Inter Tight',sans-serif; --f-m:'JetBrains Mono',monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--f);background:var(--mist);color:var(--text);-webkit-font-smoothing:antialiased}
+h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.035em;line-height:1.05}
+p{margin:0}
+svg{display:block}
+a{color:inherit}
+.mono{font-family:var(--f-m);font-size:10px;letter-spacing:.16em;text-transform:uppercase}
+
+.wrap{max-width:1080px;margin:0 auto;padding:0 40px}
+.sec{padding:72px 0;border-bottom:1px solid var(--line)}
+.sec:last-child{border-bottom:none}
+.kick{font-family:var(--f-m);font-size:10px;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--celeste-dk);margin-bottom:16px}
+.sec h2{font-size:30px;margin-bottom:12px}
+.sec .lead{color:var(--muted);font-size:16px;line-height:1.6;max-width:600px}
+
+/* navegación entre rutas */
+.routes{background:var(--deep);padding:11px 0}
+.routes .in{max-width:1080px;margin:0 auto;padding:0 40px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.routes .mono{color:#5E8296;margin-right:8px}
+.routes a{font-family:var(--f-m);font-size:10px;letter-spacing:.14em;text-transform:uppercase;
+  padding:6px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.18);color:#9EC0CE;text-decoration:none}
+.routes a.on{background:#fff;border-color:#fff;color:var(--abyss)}
+
+.lock{display:inline-flex;align-items:center;gap:14px}
+.lock .wm{font-weight:600;letter-spacing:-.045em;line-height:1}
+.lock.on-dark .wm{color:#fff}
+.lock.on-light .wm{color:var(--abyss)}
+
+.hero{background:var(--abyss);position:relative;overflow:hidden;padding:96px 0 84px}
+.hero .grat{position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.026) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.026) 1px,transparent 1px);background-size:88px 88px}
+.hero .in{position:relative;z-index:2;text-align:center}
+.hero .mono{color:var(--celeste);margin-bottom:38px}
+.hero .cap{color:var(--on-dark-mut);font-size:15px;margin-top:34px}
+
+.grid{display:grid;gap:18px;margin-top:36px}
+.g2{grid-template-columns:1fr 1fr}
+.g3{grid-template-columns:repeat(3,1fr)}
+.tile{border-radius:18px;padding:34px;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;gap:20px;min-height:190px;position:relative;overflow:hidden}
+.tile .mono{position:absolute;top:16px;left:18px;font-size:9px;letter-spacing:.14em}
+.t-dark{background:var(--abyss)} .t-dark .mono{color:#5E8296}
+.t-deep{background:var(--deep-2)} .t-deep .mono{color:#5E8296}
+.t-light{background:var(--surface);border:1px solid var(--line)} .t-light .mono{color:var(--muted)}
+.t-cel{background:var(--celeste)} .t-cel .mono{color:rgba(6,19,24,.5)}
+
+.build{display:grid;grid-template-columns:340px 1fr;gap:44px;align-items:center;margin-top:36px}
+.build-box{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:28px;
+  display:flex;align-items:center;justify-content:center}
+.notes{padding:0;margin:0}
+.notes li{list-style:none;display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line-2);
+  font-size:14.5px;line-height:1.55}
+.notes li:last-child{border-bottom:none}
+.notes b{font-family:var(--f-m);font-size:10px;letter-spacing:.12em;color:var(--celeste-dk);
+  flex-shrink:0;width:30px;padding-top:3px}
+.notes span{color:var(--muted)}
+.notes strong{color:var(--text);font-weight:600}
+
+.sizes{display:flex;align-items:flex-end;gap:40px;flex-wrap:wrap;background:var(--abyss);
+  border-radius:18px;padding:40px;margin-top:36px}
+.size-i{display:flex;flex-direction:column;align-items:center;gap:14px}
+.size-i .mono{color:#5E8296;font-size:9px}
+
+.pal{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:32px}
+.sw{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--surface)}
+.sw .c{height:88px}
+.sw .m{padding:13px 15px}
+.sw .n{font-size:13.5px;font-weight:600}
+.sw .h{font-family:var(--f-m);font-size:10.5px;color:var(--muted);margin-top:3px;letter-spacing:.04em}
+
+.dont{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:32px}
+.d-i{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px;
+  display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center}
+.d-i .box{height:78px;display:flex;align-items:center;justify-content:center;width:100%}
+.d-i .lbl{font-size:12.5px;color:var(--muted);line-height:1.45}
+.d-i .x{width:19px;height:19px;border-radius:50%;background:#FBEAEA;color:#C4342C;
+  display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex-shrink:0}
+.d-hd{display:flex;align-items:center;gap:9px;justify-content:center}
+
+.clear{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:44px;
+  margin-top:36px;display:flex;justify-content:center}
+
+/* comparación final */
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:20px;overflow:hidden;margin-top:36px}
+.vs>div{padding:52px 34px;display:flex;flex-direction:column;align-items:center;gap:26px;text-align:center}
+.vs .a{background:var(--deep-2)}
+.vs .b{background:var(--abyss)}
+.vs .rt{font-family:var(--f-m);font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--celeste)}
+.vs .nm{color:#fff;font-size:19px;font-weight:600;letter-spacing:-.03em}
+.vs .ds{color:var(--on-dark-mut);font-size:13.5px;line-height:1.6;max-width:280px}
+
+@media (max-width:900px){
+  .wrap,.routes .in{padding:0 22px}
+  .g3,.pal,.dont{grid-template-columns:1fr 1fr}
+  .build{grid-template-columns:1fr;gap:28px}
+  .sec h2{font-size:24px}
+  .sizes{gap:26px;padding:28px}
+}
+@media (max-width:560px){
+  .g2,.g3,.pal,.dont,.vs{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- ══════════ MARCA · OPCIÓN B ══════════ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <linearGradient id="lg-chk" x1="17.5" y1="32" x2="35.5" y2="10.5" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#3BB8E8"/><stop offset=".5" stop-color="#7FD6F5"/><stop offset="1" stop-color="#3ED9A4"/>
+  </linearGradient>
+
+  <!-- completa: dos tonos. Trazo corto exactamente a 45°, largo a 50° -->
+  <symbol id="mkb" viewBox="0 0 44 44">
+    <path d="M9.5 24 L17.5 32" fill="none" stroke="currentColor" stroke-width="5"
+          stroke-linecap="round" opacity=".34"/>
+    <path d="M17.5 32 L35.5 10.5" fill="none" stroke="url(#lg-chk)" stroke-width="5"
+          stroke-linecap="round"/>
+  </symbol>
+
+  <!-- compacta: un solo trazo, más grueso, para 24 px o menos -->
+  <symbol id="mkb-s" viewBox="0 0 44 44">
+    <path d="M9.5 24 L17.5 32 L35.5 10.5" fill="none" stroke="url(#lg-chk)" stroke-width="6.4"
+          stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <!-- monocromo -->
+  <symbol id="mkb-mono" viewBox="0 0 44 44">
+    <path d="M9.5 24 L17.5 32" fill="none" stroke="currentColor" stroke-width="5"
+          stroke-linecap="round" opacity=".45"/>
+    <path d="M17.5 32 L35.5 10.5" fill="none" stroke="currentColor" stroke-width="5"
+          stroke-linecap="round"/>
+  </symbol>
+
+  <!-- contenedor tipo ícono de app -->
+  <symbol id="mkb-box" viewBox="0 0 44 44">
+    <rect width="44" height="44" rx="12" fill="#061318"/>
+    <path d="M11 24 L17.5 30.5" fill="none" stroke="#fff" stroke-width="4.4"
+          stroke-linecap="round" opacity=".38"/>
+    <path d="M17.5 30.5 L33.5 11.5" fill="none" stroke="url(#lg-chk)" stroke-width="4.4"
+          stroke-linecap="round"/>
+  </symbol>
+</defs></svg>
+
+<div class="routes"><div class="in">
+  <span class="mono">Rutas</span>
+  <a href="index.html">A · Frasco</a>
+  <a href="opcion-a2.html">A2 · Frasco legible</a>
+  <a href="opcion-b.html" class="on">B · La V</a>
+  <a href="opcion-c.html">C · Calendario</a>
+  <a href="opcion-d.html">D · Gota</a>
+  <a href="opcion-e.html">E · Grupo</a>
+  <a href="opcion-f.html">F · La u</a>
+  <a href="evolucion.html">★ Evolución · frasco</a>
+  <a href="evolucion-jeringa.html">★ Evolución · jeringa</a>
+  <a href="contenedor.html">◆ El contenedor</a>
+</div></div>
+
+<!-- ══════════ HERO ══════════ -->
+<div class="hero">
+  <div class="grat"></div>
+  <div class="wrap in">
+    <div class="mono">Opción B · La V aplicada</div>
+    <div class="lock on-dark" style="gap:22px">
+      <svg style="width:76px;height:76px;color:#fff"><use href="#mkb"/></svg>
+      <span class="wm" style="font-size:62px">TuVacuna</span>
+    </div>
+    <p class="cap">La V de Vacuna es el mismo trazo que el tilde de "aplicada".</p>
+  </div>
+</div>
+
+<!-- ══════════ IDEA ══════════ -->
+<div class="wrap"><div class="sec">
+  <div class="kick">La idea</div>
+  <h2>Una forma, dos lecturas.</h2>
+  <p class="lead">El tilde es el símbolo universal de "hecho". En TuVacuna es además la inicial de <strong style="color:var(--text)">Vacuna</strong>: la misma forma dice el nombre y dice el estado. Y hay una tercera lectura, la que importa: el trazo corto es lo que ya recorriste, el largo con degradado es lo que sigue. La marca no representa protección en abstracto — representa una dosis marcada como puesta.</p>
+
+  <div class="build">
+    <div class="build-box">
+      <svg viewBox="0 0 220 220" style="width:100%;height:auto">
+        <defs><pattern id="pgb" width="20" height="20" patternUnits="userSpaceOnUse">
+          <path d="M20 0H0v20" fill="none" stroke="#EAF1F5" stroke-width="1"/></pattern>
+          <linearGradient id="lg-big" x1="87.5" y1="160" x2="177.5" y2="52.5" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#3BB8E8"/><stop offset=".5" stop-color="#7FD6F5"/><stop offset="1" stop-color="#3ED9A4"/>
+          </linearGradient></defs>
+        <rect width="220" height="220" fill="url(#pgb)"/>
+        <g stroke="#DBE6ED" stroke-width="1" stroke-dasharray="3 4" fill="none">
+          <path d="M0 120h220M0 160h220M0 52.5h220M47.5 0v220M87.5 0v220M177.5 0v220"/>
+        </g>
+        <path d="M47.5 120 L87.5 160" fill="none" stroke="#0C2430" stroke-width="25"
+              stroke-linecap="round" opacity=".34"/>
+        <path d="M87.5 160 L177.5 52.5" fill="none" stroke="url(#lg-big)" stroke-width="25"
+              stroke-linecap="round"/>
+        <g font-family="JetBrains Mono" font-size="9" fill="#5C7686" letter-spacing="1">
+          <text x="50" y="110">45°</text>
+          <text x="148" y="44">50°</text>
+        </g>
+      </svg>
+    </div>
+    <ul class="notes">
+      <li><b>01</b><span><strong>Trazo corto · lo recorrido.</strong> Baja a 45° exactos, en el color del texto al 34 %. Es el historial ya cargado: presente pero sin protagonismo.</span></li>
+      <li><b>02</b><span><strong>Trazo largo · lo que sigue.</strong> Sube a 50° con el degradado celeste → vital: cinco grados más empinado que la bajada, para que el gesto se lea hacia arriba y no como una V simétrica.</span></li>
+      <li><b>03</b><span><strong>Terminales redondeados.</strong> Radio igual a la mitad del grosor. Evita que el tilde se lea agresivo o clínico de más.</span></li>
+      <li><b>04</b><span><strong>Vértice descentrado.</strong> Apoyado abajo a la izquierda, no al centro: le da el impulso ascendente que un tilde centrado pierde.</span></li>
+    </ul>
+  </div>
+</div></div>
+
+<!-- ══════════ VARIANTES ══════════ -->
+<div class="wrap"><div class="sec">
+  <div class="kick">Variantes</div>
+  <h2>Cuatro configuraciones.</h2>
+  <p class="lead">La marca desnuda para el sitio; la encajada en contenedor para el ícono de la app, donde necesita un fondo propio.</p>
+
+  <div class="grid g2">
+    <div class="tile t-dark"><span class="mono">Horizontal · principal</span>
+      <div class="lock on-dark">
+        <svg style="width:38px;height:38px;color:#fff"><use href="#mkb"/></svg>
+        <span class="wm" style="font-size:31px">TuVacuna</span>
+      </div>
+    </div>
+    <div class="tile t-light"><span class="mono">Horizontal · fondo claro</span>
+      <div class="lock on-light">
+        <svg style="width:38px;height:38px;color:var(--abyss)"><use href="#mkb"/></svg>
+        <span class="wm" style="font-size:31px">TuVacuna</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid g3">
+    <div class="tile t-deep"><span class="mono">Apilada</span>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:15px">
+        <svg style="width:54px;height:54px;color:#fff"><use href="#mkb"/></svg>
+        <span style="font-size:25px;color:#fff;font-weight:600;letter-spacing:-.045em">TuVacuna</span>
+      </div>
+    </div>
+    <div class="tile t-light"><span class="mono">Ícono de app</span>
+      <svg style="width:66px;height:66px"><use href="#mkb-box"/></svg>
+    </div>
+    <div class="tile t-cel"><span class="mono">Monocromo</span>
+      <svg style="width:62px;height:62px;color:var(--abyss)"><use href="#mkb-mono"/></svg>
+    </div>
+  </div>
+</div></div>
+
+<!-- ══════════ TAMAÑOS ══════════ -->
+<div class="wrap"><div class="sec">
+  <div class="kick">Escala</div>
+  <h2>El tilde aguanta cualquier tamaño.</h2>
+  <p class="lead">Es la ventaja de esta ruta frente a la circular: dos trazos gruesos no se empastan nunca. Debajo de 24 px se unifica en un solo trazo con degradado, porque el tramo al 34 % desaparece contra el fondo.</p>
+
+  <div class="sizes">
+    <div class="size-i"><svg style="width:64px;height:64px;color:#fff"><use href="#mkb"/></svg><span class="mono">64 · completa</span></div>
+    <div class="size-i"><svg style="width:40px;height:40px;color:#fff"><use href="#mkb"/></svg><span class="mono">40 · completa</span></div>
+    <div class="size-i"><svg style="width:32px;height:32px;color:#fff"><use href="#mkb"/></svg><span class="mono">32 · completa</span></div>
+    <div class="size-i"><svg style="width:24px;height:24px;color:#fff"><use href="#mkb-s"/></svg><span class="mono">24 · compacta</span></div>
+    <div class="size-i"><svg style="width:16px;height:16px;color:#fff"><use href="#mkb-s"/></svg><span class="mono">16 · compacta</span></div>
+  </div>
+</div></div>
+
+<!-- ══════════ AIRE ══════════ -->
+<div class="wrap"><div class="sec">
+  <div class="kick">Área de resguardo</div>
+  <h2>El grosor del trazo, por lado.</h2>
+  <p class="lead">En la marca de 44 px, el trazo mide 5 px: ese es el aire mínimo alrededor. Nada entra en esa zona.</p>
+  <div class="clear">
+    <svg viewBox="0 0 300 116" style="width:100%;max-width:520px;height:auto">
+      <rect x="1" y="1" width="298" height="114" fill="none" stroke="#DBE6ED" stroke-width="1" stroke-dasharray="4 4" rx="6"/>
+      <rect x="25" y="25" width="250" height="66" fill="#F5F9FB" stroke="#3BB8E8" stroke-width="1" stroke-dasharray="3 3" rx="4"/>
+      <g transform="translate(41 34)">
+        <svg x="0" y="0" width="48" height="48" viewBox="0 0 44 44" style="color:#0C2430" overflow="visible"><use href="#mkb"/></svg>
+        <text x="60" y="34" font-family="Inter Tight" font-size="27" font-weight="600"
+              letter-spacing="-1.2" fill="#0C2430">TuVacuna</text>
+      </g>
+      <g font-family="JetBrains Mono" font-size="8" fill="#5C7686" letter-spacing="1">
+        <text x="150" y="17" text-anchor="middle">AIRE = GROSOR</text>
+        <text x="13" y="62" text-anchor="middle">G</text>
+      </g>
+      <g stroke="#3BB8E8" stroke-width="1"><path d="M150 20v5M25 58h-12"/></g>
+    </svg>
+  </div>
+</div></div>
+
+<!-- ══════════ PALETA ══════════ -->
+<div class="wrap"><div class="sec">
+  <div class="kick">Color</div>
+  <h2>La misma paleta que la ruta A.</h2>
+  <p class="lead" style="margin-bottom:0">Las dos rutas comparten sistema de color y tipografía. Lo único que cambia es la forma, así que podés elegir sin rehacer nada más.</p>
+  <div class="pal">
+    <div class="sw"><div class="c" style="background:#061318"></div><div class="m"><div class="n">Abismo</div><div class="h">#061318</div></div></div>
+    <div class="sw"><div class="c" style="background:#3BB8E8"></div><div class="m"><div class="n">Celeste</div><div class="h">#3BB8E8</div></div></div>
+    <div class="sw"><div class="c" style="background:#7FD6F5"></div><div class="m"><div class="n">Celeste claro</div><div class="h">#7FD6F5</div></div></div>
+    <div class="sw"><div class="c" style="background:#3ED9A4"></div><div class="m"><div class="n">Vital</div><div class="h">#3ED9A4</div></div></div>
+  </div>
+</div></div>
+
+<!-- ══════════ USOS INCORRECTOS ══════════ -->
+<div class="wrap"><div class="sec">
+  <div class="kick">Usos incorrectos</div>
+  <h2>Qué rompe la marca.</h2>
+  <div class="dont">
+    <div class="d-i">
+      <div class="box"><svg style="width:56px;height:56px;color:#0C2430;transform:rotate(18deg)"><use href="#mkb"/></svg></div>
+      <div class="d-hd"><span class="x">✕</span><span class="lbl">No rotarla. Pierde el sentido ascendente.</span></div>
+    </div>
+    <div class="d-i">
+      <div class="box"><svg style="width:54px;height:54px;color:#0C2430;transform:scaleX(1.5)"><use href="#mkb"/></svg></div>
+      <div class="d-hd"><span class="x">✕</span><span class="lbl">No deformarla. Los ángulos son fijos.</span></div>
+    </div>
+    <div class="d-i">
+      <div class="box"><svg viewBox="0 0 44 44" style="width:56px;height:56px">
+        <path d="M9.5 23.5 L17 31.5 L35.5 10.5" fill="none" stroke="#0C2430" stroke-width="1.6"
+              stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div class="d-hd"><span class="x">✕</span><span class="lbl">No afinar el trazo. El grosor es la marca.</span></div>
+    </div>
+    <div class="d-i">
+      <div class="box" style="background:#E9F0F3;border-radius:10px">
+        <svg style="width:56px;height:56px;color:#B9C9D2"><use href="#mkb-mono"/></svg></div>
+      <div class="d-hd"><span class="x">✕</span><span class="lbl">No sobre fondos de bajo contraste.</span></div>
+    </div>
+  </div>
+</div></div>
+
+<!-- ══════════ COMPARACIÓN ══════════ -->
+<div class="wrap"><div class="sec">
+  <div class="kick">Para decidir</div>
+  <h2>Las dos rutas, lado a lado.</h2>
+  <p class="lead">Misma paleta, misma tipografía, mismo sistema. Lo único que se elige acá es la forma y lo que esa forma cuenta.</p>
+
+  <div class="vs">
+    <div class="a">
+      <span class="rt">Ruta A</span>
+      <div class="lock on-dark" style="gap:14px">
+        <svg viewBox="0 0 44 44" style="width:44px;height:44px;color:#fff">
+          <g stroke="currentColor" fill="none" opacity=".28" stroke-width="1.4" stroke-linecap="round">
+            <path d="M22 1.6v3.4M22 39v3.4M1.6 22h3.4M39 22h3.4"/></g>
+          <circle cx="22" cy="22" r="15" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".22"/>
+          <circle cx="22" cy="22" r="15" fill="none" stroke="url(#lg-chk)" stroke-width="3.4"
+                  stroke-linecap="round" stroke-dasharray="73.3 94.2" transform="rotate(-90 22 22)"/>
+          <circle cx="22" cy="22" r="6.4" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".45"/>
+          <circle cx="22" cy="22" r="2.5" fill="currentColor"/>
+        </svg>
+        <span class="wm" style="font-size:29px">TuVacuna</span>
+      </div>
+      <div><div class="nm">El frasco</div>
+        <p class="ds" style="margin-top:9px">Habla del objeto y del dato. Más fría, más de instrumento. El arco es la cobertura, así que la marca y la métrica son lo mismo.</p></div>
+    </div>
+    <div class="b">
+      <span class="rt">Ruta B</span>
+      <div class="lock on-dark" style="gap:14px">
+        <svg style="width:44px;height:44px;color:#fff"><use href="#mkb"/></svg>
+        <span class="wm" style="font-size:29px">TuVacuna</span>
+      </div>
+      <div><div class="nm">La V aplicada</div>
+        <p class="ds" style="margin-top:9px">Habla del logro y del nombre. Más directa y más cálida. Se lee al instante y aguanta mejor los tamaños chicos.</p></div>
+    </div>
+  </div>
+</div></div>
+
+<div style="background:var(--abyss);padding:80px 0">
+  <div class="wrap" style="text-align:center">
+    <div class="lock on-dark" style="gap:16px">
+      <svg style="width:46px;height:46px;color:#fff"><use href="#mkb"/></svg>
+      <span class="wm" style="font-size:38px">TuVacuna</span>
+    </div>
+    <p class="mono" style="color:#5E8296;margin-top:28px">Inter Tight 600 · tracking −0.045em</p>
+  </div>
+</div>
+
+</body>
+</html>

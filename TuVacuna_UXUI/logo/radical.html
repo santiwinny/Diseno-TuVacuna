@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TuVacuna — Tres rutas radicales</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --abyss:#061318; --deep:#0A1D24; --deep-2:#0E262F;
+  --celeste:#3BB8E8; --celeste-lt:#7FD6F5; --celeste-dk:#1B8FC2;
+  --vital:#3ED9A4; --vital-dk:#0F9E72;
+  --mist:#EEF4F7; --surface:#FFF; --line:#DBE6ED; --line-2:#EAF1F5;
+  --text:#0C2430; --muted:#5C7686; --on-dark:#E6F2F8; --on-dark-mut:#8BADBE;
+  --f:'Inter Tight',sans-serif; --f-m:'JetBrains Mono',monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--f);background:var(--mist);color:var(--text);-webkit-font-smoothing:antialiased}
+h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.035em;line-height:1.05}
+p{margin:0} svg{display:block} a{color:inherit}
+.mono{font-family:var(--f-m);font-size:10px;letter-spacing:.16em;text-transform:uppercase}
+.wrap{max-width:1080px;margin:0 auto;padding:0 40px}
+.sec{padding:70px 0;border-bottom:1px solid var(--line)}
+.sec:last-child{border-bottom:none}
+.kick{font-family:var(--f-m);font-size:10px;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--celeste-dk);margin-bottom:16px}
+.sec h2{font-size:30px;margin-bottom:12px}
+.sec .lead{color:var(--muted);font-size:16px;line-height:1.6;max-width:640px}
+.routes{background:var(--deep);padding:11px 0}
+.routes .in{max-width:1080px;margin:0 auto;padding:0 40px;display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.routes .mono{color:#5E8296;margin-right:6px}
+.routes a{font-family:var(--f-m);font-size:8.5px;letter-spacing:.11em;text-transform:uppercase;
+  padding:6px 11px;border-radius:999px;border:1px solid rgba(255,255,255,.18);color:#9EC0CE;text-decoration:none}
+.routes a.on{background:#fff;border-color:#fff;color:var(--abyss)}
+.hero{background:var(--abyss);position:relative;overflow:hidden;padding:88px 0 76px}
+.hero .grat{position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.026) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.026) 1px,transparent 1px);background-size:88px 88px}
+.hero .in{position:relative;z-index:2;text-align:center}
+.hero .mono{color:var(--celeste);margin-bottom:34px}
+.hero h1{font-size:clamp(34px,5vw,58px);color:#fff;letter-spacing:-.04em;line-height:1.02}
+.hero .cap{color:var(--on-dark-mut);font-size:15px;margin-top:26px}
+/* bloque de concepto */
+.cpt{border:1px solid var(--line);border-radius:20px;overflow:hidden;margin-top:26px;background:var(--surface)}
+.cpt-top{background:var(--abyss);padding:56px 34px;display:flex;align-items:center;
+  justify-content:center;min-height:230px}
+.cpt-body{padding:28px 32px}
+.cpt-body h3{font-size:22px;margin-bottom:10px}
+.cpt-body p{color:var(--muted);font-size:14.5px;line-height:1.62;max-width:640px}
+.cpt-body p+p{margin-top:12px}
+.strip{display:flex;align-items:center;gap:30px;flex-wrap:wrap;padding:24px 32px;
+  background:var(--abyss);border-top:1px solid rgba(255,255,255,.08)}
+.strip .si{display:flex;flex-direction:column;align-items:center;gap:11px}
+.strip .mono{color:#5E8296;font-size:8.5px}
+.verdict{display:flex;gap:9px;margin-top:18px;flex-wrap:wrap}
+.vb{font-family:var(--f-m);font-size:8.5px;letter-spacing:.13em;text-transform:uppercase;
+  padding:5px 11px;border-radius:999px}
+.vb.ok{background:rgba(62,217,164,.16);color:var(--vital-dk)}
+.vb.mid{background:rgba(255,180,67,.18);color:#9A5F05}
+.vb.no{background:#FBEAEA;color:#C4342C}
+.medido{background:#EAF4FA;border:1px solid #BEDCEC;border-radius:16px;padding:22px 24px;margin-top:28px}
+.medido p{font-size:14px;line-height:1.6;color:#1D4C64}
+.medido strong{color:#0C3247}
+table.m{width:100%;border-collapse:collapse;margin-top:14px;font-size:13.5px}
+table.m th{text-align:left;font-family:var(--f-m);font-size:9.5px;letter-spacing:.12em;
+  text-transform:uppercase;color:#4A7B93;padding:9px 10px;border-bottom:1px solid #BEDCEC}
+table.m td{padding:9px 10px;border-bottom:1px solid #D6E8F2;color:#1D4C64}
+table.m tr:last-child td{border-bottom:none}
+.n{font-family:var(--f-m);font-size:12.5px}
+/* R1 · logotipo que se llena */
+.fillmark{display:inline-block;position:relative;line-height:1}
+.fillmark .base{color:rgba(255,255,255,.24);font-weight:700;letter-spacing:-.045em}
+.fillmark .top{position:absolute;inset:0;overflow:hidden;white-space:nowrap;
+  background:linear-gradient(96deg,#3BB8E8,#7FD6F5 55%,#3ED9A4);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  font-weight:700;letter-spacing:-.045em}
+.pcts{display:flex;gap:36px;flex-wrap:wrap;justify-content:center}
+.pct-i{display:flex;flex-direction:column;align-items:center;gap:12px}
+.pct-i .mono{color:#5E8296;font-size:9px}
+@media (max-width:900px){
+  .wrap,.routes .in{padding:0 22px}
+  .sec h2{font-size:24px} .cpt-top{padding:34px 18px}
+  .strip{gap:20px;padding:20px}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <linearGradient id="lgr" x1="4" y1="38" x2="40" y2="8" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#3BB8E8"/><stop offset=".55" stop-color="#7FD6F5"/><stop offset="1" stop-color="#3ED9A4"/>
+  </linearGradient>
+
+  <!-- ══ R2 · el código del carnet ══ -->
+  <symbol id="r2" viewBox="0 0 44 44">
+    <g fill="url(#lgr)">
+      <rect x="5"  y="14" width="3.2" height="16" rx="1.6"/>
+      <rect x="10" y="11" width="2"   height="22" rx="1"/>
+      <rect x="14" y="16" width="3.6" height="12" rx="1.8"/>
+      <rect x="19.4" y="9" width="2.4" height="26" rx="1.2"/>
+      <rect x="23.6" y="15" width="1.8" height="14" rx=".9"/>
+      <rect x="27" y="12" width="3.4" height="20" rx="1.7"/>
+    </g>
+    <g fill="currentColor" opacity=".28">
+      <rect x="32.2" y="16" width="2"   height="12" rx="1"/>
+      <rect x="36"   y="13" width="3.2" height="18" rx="1.6"/>
+    </g>
+  </symbol>
+  <symbol id="r2-s" viewBox="0 0 44 44">
+    <g fill="url(#lgr)">
+      <rect x="6"  y="13" width="5" height="18" rx="2.5"/>
+      <rect x="14" y="9"  width="5" height="26" rx="2.5"/>
+      <rect x="22" y="15" width="5" height="14" rx="2.5"/>
+    </g>
+    <g fill="currentColor" opacity=".3"><rect x="30" y="12" width="5" height="20" rx="2.5"/></g>
+  </symbol>
+
+  <!-- ══ R3 · el bloque ══ -->
+  <symbol id="r3" viewBox="0 0 44 44">
+    <mask id="mR3">
+      <rect width="44" height="44" fill="#fff"/>
+      <text x="22" y="31.5" font-family="Inter Tight, sans-serif" font-size="27" font-weight="900"
+            letter-spacing="-2" text-anchor="middle" fill="#000">TV</text>
+    </mask>
+    <rect width="44" height="44" rx="3" fill="url(#lgr)" mask="url(#mR3)"/>
+  </symbol>
+  <symbol id="r3-mono" viewBox="0 0 44 44">
+    <mask id="mR3b">
+      <rect width="44" height="44" fill="#fff"/>
+      <text x="22" y="31.5" font-family="Inter Tight, sans-serif" font-size="27" font-weight="900"
+            letter-spacing="-2" text-anchor="middle" fill="#000">TV</text>
+    </mask>
+    <rect width="44" height="44" rx="3" fill="currentColor" mask="url(#mR3b)"/>
+  </symbol>
+</defs></svg>
+
+<div class="routes"><div class="in">
+  <span class="mono">Rutas</span>
+  <a href="index.html">A</a><a href="opcion-a2.html">A2</a><a href="opcion-b.html">B</a>
+  <a href="opcion-c.html">C</a><a href="opcion-d.html">D</a><a href="opcion-e.html">E</a>
+  <a href="opcion-f.html">F</a>
+  <a href="evolucion.html">★ Evol frasco</a><a href="evolucion-jeringa.html">★ Evol jeringa</a>
+  <a href="contenedor.html">◆ Contenedor</a><a href="digital.html">▣ Digital</a>
+  <a href="radical.html" class="on">⚡ Radicales</a>
+</div></div>
+
+<div class="hero">
+  <div class="grat"></div>
+  <div class="wrap in">
+    <div class="mono">Tres rutas radicales</div>
+    <h1>Romper la receta.</h1>
+    <p class="cap">Todo lo anterior era contenedor + objeto + arco. Estas tres no.</p>
+  </div>
+</div>
+
+<!-- ══════════ EL PLANTEO ══════════ -->
+<div class="wrap"><div class="sec">
+  <div class="kick">El planteo</div>
+  <h2>Once marcas, una sola receta.</h2>
+  <p class="lead">Mirando todo lo que llevamos: escudo con frasco, escudo con jeringa, anillo con frasco, carnet con jeringa, círculos, puntos, gotas. Cambia el envase y cambia el contenido, pero <strong style="color:var(--text)">la gramática es siempre la misma</strong>: una forma que contiene otra forma, con un arco de progreso alrededor. Eso está bien resuelto, pero no es una idea — es una plantilla.</p>
+  <p class="lead" style="margin-top:16px">Estas tres rompen algo estructural. La primera <strong style="color:var(--text)">elimina el símbolo</strong>. La segunda hace que <strong style="color:var(--text)">el logo sea distinto para cada persona</strong>. La tercera <strong style="color:var(--text)">abandona el trazo fino</strong> y se va a masa pura.</p>
+</div></div>
+
+<!-- ══════════ R1 ══════════ -->
+<div class="wrap"><div class="sec">
+  <div class="kick">Radical 1</div>
+  <div class="cpt">
+    <div class="cpt-top" style="flex-direction:column;gap:34px">
+      <div class="fillmark" style="font-size:64px">
+        <span class="base">TuVacuna</span>
+        <span class="top" id="fm80" style="width:80%">TuVacuna</span>
+      </div>
+      <div class="pcts">
+        <div class="pct-i">
+          <div class="fillmark" style="font-size:26px">
+            <span class="base">TuVacuna</span><span class="top" style="width:20%">TuVacuna</span></div>
+          <span class="mono">20 %</span></div>
+        <div class="pct-i">
+          <div class="fillmark" style="font-size:26px">
+            <span class="base">TuVacuna</span><span class="top" style="width:55%">TuVacuna</span></div>
+          <span class="mono">55 %</span></div>
+        <div class="pct-i">
+          <div class="fillmark" style="font-size:26px">
+            <span class="base">TuVacuna</span><span class="top" style="width:100%">TuVacuna</span></div>
+          <span class="mono">100 %</span></div>
+      </div>
+    </div>
+    <div class="cpt-body">
+      <h3>El logotipo que se llena</h3>
+      <p><strong style="color:var(--text)">No hay símbolo. La palabra es la barra de progreso.</strong> "TuVacuna" se dibuja en un gris apagado y se rellena de izquierda a derecha en degradado según tu cobertura real. Si tenés el 20 % del esquema, se te llena hasta la "V". Si estás al día, se llena entera.</p>
+      <p>Es radical por dos motivos. Mata el pictograma —el elemento que veníamos dando por obligatorio— y convierte la identidad en un <strong style="color:var(--text)">instrumento de lectura</strong>: mirás el logo y sabés cómo estás. Ninguna marca de salud hace eso.</p>
+      <p>El riesgo es real: sin símbolo no hay favicon ni ícono de app. Necesita una marca reducida aparte, que sería la misma barra sin las letras.</p>
+      <div class="verdict">
+        <span class="vb ok">Concepto más fuerte</span>
+        <span class="vb no">Sin ícono propio</span>
+      </div>
+    </div>
+  </div>
+</div></div>
+
+<!-- ══════════ R2 ══════════ -->
+<div class="wrap"><div class="sec">
+  <div class="kick">Radical 2</div>
+  <div class="cpt">
+    <div class="cpt-top" style="gap:44px;flex-wrap:wrap">
+      <svg style="width:120px;height:120px;color:#fff"><use href="#r2"/></svg>
+      <div style="display:inline-flex;align-items:center;gap:18px">
+        <svg style="width:40px;height:40px;color:#fff"><use href="#r2"/></svg>
+        <span style="font-size:34px;color:#fff;font-weight:600;letter-spacing:-.045em">TuVacuna</span>
+      </div>
+    </div>
+    <div class="cpt-body">
+      <h3>El código del carnet</h3>
+      <p>Ocho franjas verticales de anchos y alturas distintas. <strong style="color:var(--text)">Cada franja es una dosis de tu vida.</strong> Las que ya te diste van en degradado; las que faltan, apagadas. El orden y las proporciones salen de tu historial real, así que <strong style="color:var(--text)">el logo de cada persona es distinto</strong> — y el tuyo cambia cuando te vacunás.</p>
+      <p>Lee como código de barras, como espectrograma, como partitura. Es técnico y frío en el buen sentido: no ilustra la vacunación, la <em>codifica</em>. Y a diferencia de todo lo anterior, no se parece a ningún logo de salud.</p>
+      <p>Para uso institucional hay una versión fija de 8 franjas, que es la que ves acá. La generativa queda para la app y para piezas personalizadas.</p>
+      <div class="verdict">
+        <span class="vb ok">Nada se le parece</span>
+        <span class="vb ok">Aguanta chico</span>
+        <span class="vb mid">Puede leerse "código de barras"</span>
+      </div>
+    </div>
+    <div class="strip">
+      <div class="si"><svg style="width:64px;height:64px;color:#fff"><use href="#r2"/></svg><span class="mono">64</span></div>
+      <div class="si"><svg style="width:40px;height:40px;color:#fff"><use href="#r2"/></svg><span class="mono">40</span></div>
+      <div class="si"><svg style="width:32px;height:32px;color:#fff"><use href="#r2"/></svg><span class="mono">32</span></div>
+      <div class="si"><svg style="width:24px;height:24px;color:#fff"><use href="#r2-s"/></svg><span class="mono">24 · 4 franjas</span></div>
+      <div class="si"><svg style="width:16px;height:16px;color:#fff"><use href="#r2-s"/></svg><span class="mono">16 · 4 franjas</span></div>
+    </div>
+  </div>
+</div></div>
+
+<!-- ══════════ R3 ══════════ -->
+<div class="wrap"><div class="sec">
+  <div class="kick">Radical 3</div>
+  <div class="cpt">
+    <div class="cpt-top" style="gap:44px;flex-wrap:wrap">
+      <svg style="width:120px;height:120px"><use href="#r3"/></svg>
+      <div style="display:inline-flex;align-items:center;gap:18px">
+        <svg style="width:44px;height:44px"><use href="#r3"/></svg>
+        <span style="font-size:34px;color:#fff;font-weight:600;letter-spacing:-.045em">TuVacuna</span>
+      </div>
+    </div>
+    <div class="cpt-body">
+      <h3>El bloque</h3>
+      <p>Un rectángulo macizo con las iniciales caladas en tipografía negrísima. <strong style="color:var(--text)">Sin ícono, sin trazo fino, sin nada que se empaste.</strong> Es lo contrario de todo lo que veníamos haciendo: donde antes había líneas de 1,4 px y detalles calibrados, acá hay masa.</p>
+      <p>Es la ruta más segura técnicamente —un bloque sólido se lee a cualquier tamaño y sobre cualquier fondo— y la más arriesgada de marca: no dice nada de vacunas. Apuesta a que el nombre haga el trabajo y el símbolo solo tenga que ser <em>reconocible</em>, como el de un banco o un diario.</p>
+      <p>Funciona si TuVacuna se piensa como institución, no como app médica.</p>
+      <div class="verdict">
+        <span class="vb ok">Imposible de romper</span>
+        <span class="vb mid">No dice "vacunas"</span>
+      </div>
+    </div>
+    <div class="strip">
+      <div class="si"><svg style="width:64px;height:64px"><use href="#r3"/></svg><span class="mono">64</span></div>
+      <div class="si"><svg style="width:40px;height:40px"><use href="#r3"/></svg><span class="mono">40</span></div>
+      <div class="si"><svg style="width:32px;height:32px"><use href="#r3"/></svg><span class="mono">32</span></div>
+      <div class="si"><svg style="width:24px;height:24px"><use href="#r3"/></svg><span class="mono">24</span></div>
+      <div class="si"><svg style="width:16px;height:16px"><use href="#r3"/></svg><span class="mono">16</span></div>
+    </div>
+  </div>
+</div></div>
+
+<!-- ══════════ MEDICIÓN ══════════ -->
+<div class="wrap"><div class="sec">
+  <div class="kick">La medición</div>
+  <h2>Cuál aguanta de verdad.</h2>
+  <p class="lead">R2 y R3 se pueden medir: rastericé cada uno y comparé el contraste entre las partes que tienen que distinguirse. R1 no entra en la tabla porque no es un símbolo — su prueba es otra.</p>
+  <div class="medido">
+    <p id="nota"><strong>Midiendo…</strong></p>
+    <table class="m" id="tabla">
+      <thead><tr><th>Ruta</th><th>Qué comparo</th><th>32 px</th><th>24 px</th><th>16 px</th><th>Veredicto</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</div></div>
+
+<div style="background:var(--abyss);padding:70px 0">
+  <div class="wrap" style="text-align:center">
+    <p class="mono" style="color:#5E8296">Inter Tight · JetBrains Mono · misma paleta que el resto</p>
+  </div>
+</div>
+
+<script>
+(async function(){
+  var defs=document.querySelector('svg defs').innerHTML;
+  async function pix(id,SZ){
+    var sym=document.getElementById(id);
+    var s='<svg xmlns="http://www.w3.org/2000/svg" width="'+SZ+'" height="'+SZ+'" viewBox="0 0 44 44">'
+      +'<defs>'+defs+'</defs><g color="#ffffff">'+sym.innerHTML+'</g></svg>';
+    var img=new Image();
+    await new Promise(function(r){img.onload=r;img.onerror=r;
+      img.src='data:image/svg+xml;base64,'+btoa(unescape(encodeURIComponent(s)));});
+    var c=document.createElement('canvas');c.width=SZ;c.height=SZ;
+    var x=c.getContext('2d');x.fillStyle='#061318';x.fillRect(0,0,SZ,SZ);x.drawImage(img,0,0);
+    var d=x.getImageData(0,0,SZ,SZ).data;
+    return function(ux,uy){
+      var px=Math.min(SZ-1,Math.max(0,Math.round(ux/44*SZ)));
+      var py=Math.min(SZ-1,Math.max(0,Math.round(uy/44*SZ)));
+      var i=(py*SZ+px)*4;return Math.round((d[i]+d[i+1]+d[i+2])/3);
+    };
+  }
+  /* Muestrear un punto suelto es frágil: si cae en el lugar equivocado miente.
+     Estas dos pruebas miden la propiedad real de cada marca sobre todo el render. */
+
+  // R2: recorre una línea horizontal y cuenta cuántas franjas siguen separándose
+  async function contarFranjas(id,SZ){
+    var f=await pix(id,SZ), prev=false, n=0;
+    for(var ux=2; ux<42; ux+=0.25){
+      var on = f(ux,22) > 90;            // 90 = punto medio entre fondo y franja
+      if(on && !prev) n++;
+      prev = on;
+    }
+    return n;
+  }
+  // R3: qué porcentaje del bloque sigue calado por las letras
+  async function porcentajeCalado(id,SZ){
+    var f=await pix(id,SZ), dentro=0, oscuro=0;
+    for(var ux=3; ux<41; ux+=0.5) for(var uy=10; uy<34; uy+=0.5){
+      dentro++; if(f(ux,uy) < 90) oscuro++;
+    }
+    return Math.round(oscuro/dentro*100);
+  }
+
+  var filas='';
+
+  // ── R2 ──
+  var esperadas={32:8, 24:4, 16:4};
+  var celdas='', ok=true;
+  for(const SZ of [32,24,16]){
+    var usa = SZ<=24 ? 'r2-s' : 'r2';
+    var n=await contarFranjas(usa,SZ), esp=esperadas[SZ];
+    var bien = n>=esp;
+    if(!bien) ok=false;
+    celdas+='<td class="n" style="color:'+(bien?'#0F9E72':'#C4342C')+';font-weight:700">'
+      +n+' / '+esp+'</td>';
+  }
+  filas+='<tr><td><strong>R2 · Código</strong></td>'
+    +'<td style="font-size:12.5px;opacity:.8">franjas que siguen separándose</td>'
+    +celdas+'<td>'+(ok?'Aguanta entero':'Pierde franjas')+'</td></tr>';
+
+  // ── R3 ──
+  celdas=''; var ok3=true, base=null;
+  for(const SZ of [32,24,16]){
+    var p=await porcentajeCalado('r3',SZ);
+    if(base===null) base=p;
+    var bien = p>=8 && Math.abs(p-base)<=6;   // el calado tiene que existir y mantenerse
+    if(!bien) ok3=false;
+    celdas+='<td class="n" style="color:'+(bien?'#0F9E72':'#C4342C')+';font-weight:700">'+p+' %</td>';
+  }
+  filas+='<tr><td><strong>R3 · Bloque</strong></td>'
+    +'<td style="font-size:12.5px;opacity:.8">superficie calada por las letras</td>'
+    +celdas+'<td>'+(ok3?'Aguanta entero':'Se cierra')+'</td></tr>';
+
+  document.querySelector('#tabla tbody').innerHTML=filas;
+  document.getElementById('nota').innerHTML=
+    '<strong>Dos pruebas distintas, cada una midiendo lo que le importa a esa marca.</strong> '
+    +'R2: cuántas franjas siguen distinguiéndose al recorrer el ancho. '
+    +'R3: qué porcentaje del bloque sigue abierto por las letras. Medido sobre el render real, no estimado.';
+})();
+</script>
+</body>
+</html>

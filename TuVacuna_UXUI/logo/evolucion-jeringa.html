@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TuVacuna — Evolución con jeringa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --abyss:#061318; --deep:#0A1D24; --deep-2:#0E262F;
+  --celeste:#3BB8E8; --celeste-lt:#7FD6F5; --celeste-dk:#1B8FC2;
+  --vital:#3ED9A4; --vital-dk:#0F9E72;
+  --mist:#EEF4F7; --surface:#FFF; --line:#DBE6ED; --line-2:#EAF1F5;
+  --text:#0C2430; --muted:#5C7686; --on-dark:#E6F2F8; --on-dark-mut:#8BADBE;
+  --f:'Inter Tight',sans-serif; --f-m:'JetBrains Mono',monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--f);background:var(--mist);color:var(--text);-webkit-font-smoothing:antialiased}
+h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.035em;line-height:1.05}
+p{margin:0} svg{display:block} a{color:inherit}
+.mono{font-family:var(--f-m);font-size:10px;letter-spacing:.16em;text-transform:uppercase}
+.wrap{max-width:1080px;margin:0 auto;padding:0 40px}
+.sec{padding:72px 0;border-bottom:1px solid var(--line)}
+.sec:last-child{border-bottom:none}
+.kick{font-family:var(--f-m);font-size:10px;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--celeste-dk);margin-bottom:16px}
+.sec h2{font-size:30px;margin-bottom:12px}
+.sec .lead{color:var(--muted);font-size:16px;line-height:1.6;max-width:620px}
+.routes{background:var(--deep);padding:11px 0}
+.routes .in{max-width:1080px;margin:0 auto;padding:0 40px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.routes .mono{color:#5E8296;margin-right:6px}
+.routes a{font-family:var(--f-m);font-size:9px;letter-spacing:.12em;text-transform:uppercase;
+  padding:6px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.18);color:#9EC0CE;text-decoration:none}
+.routes a.on{background:#fff;border-color:#fff;color:var(--abyss)}
+.lock{display:inline-flex;align-items:center;gap:14px}
+.lock .wm{font-weight:600;letter-spacing:-.045em;line-height:1}
+.lock.on-dark .wm{color:#fff} .lock.on-light .wm{color:var(--abyss)}
+.hero{background:var(--abyss);position:relative;overflow:hidden;padding:96px 0 84px}
+.hero .grat{position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.026) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.026) 1px,transparent 1px);background-size:88px 88px}
+.hero .in{position:relative;z-index:2;text-align:center}
+.hero .mono{color:var(--celeste);margin-bottom:38px}
+.hero .cap{color:var(--on-dark-mut);font-size:15px;margin-top:34px}
+.grid{display:grid;gap:18px;margin-top:36px}
+.g2{grid-template-columns:1fr 1fr} .g3{grid-template-columns:repeat(3,1fr)}
+.tile{border-radius:18px;padding:34px;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;gap:20px;min-height:190px;position:relative;overflow:hidden}
+.tile .mono{position:absolute;top:16px;left:18px;font-size:9px;letter-spacing:.14em}
+.t-dark{background:var(--abyss)} .t-dark .mono{color:#5E8296}
+.t-deep{background:var(--deep-2)} .t-deep .mono{color:#5E8296}
+.t-light{background:var(--surface);border:1px solid var(--line)} .t-light .mono{color:var(--muted)}
+.t-cel{background:var(--celeste)} .t-cel .mono{color:rgba(6,19,24,.5)}
+.build{display:grid;grid-template-columns:340px 1fr;gap:44px;align-items:center;margin-top:36px}
+.build-box{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:28px;
+  display:flex;align-items:center;justify-content:center}
+.notes{padding:0;margin:0}
+.notes li{list-style:none;display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line-2);
+  font-size:14.5px;line-height:1.55}
+.notes li:last-child{border-bottom:none}
+.notes b{font-family:var(--f-m);font-size:10px;letter-spacing:.12em;color:var(--celeste-dk);
+  flex-shrink:0;width:30px;padding-top:3px}
+.notes span{color:var(--muted)} .notes strong{color:var(--text);font-weight:600}
+.pal{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:32px}
+.sw{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--surface)}
+.sw .c{height:88px} .sw .m{padding:13px 15px}
+.sw .n{font-size:13.5px;font-weight:600}
+.sw .h{font-family:var(--f-m);font-size:10.5px;color:var(--muted);margin-top:3px;letter-spacing:.04em}
+.dont{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:32px}
+.d-i{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px;
+  display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center}
+.d-i .box{height:78px;display:flex;align-items:center;justify-content:center;width:100%}
+.d-i .lbl{font-size:12.5px;color:var(--muted);line-height:1.45}
+.d-i .x{width:19px;height:19px;border-radius:50%;background:#FBEAEA;color:#C4342C;
+  display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex-shrink:0}
+.d-hd{display:flex;align-items:center;gap:9px;justify-content:center}
+/* comparación por tamaños */
+.cmp{background:var(--abyss);border-radius:20px;padding:38px;margin-top:34px}
+.cmp-row{display:flex;align-items:flex-end;gap:38px;flex-wrap:wrap;padding:22px 0;
+  border-bottom:1px solid rgba(255,255,255,.08)}
+.cmp-row:last-child{border-bottom:none}
+.cmp-lbl{width:110px;flex-shrink:0;font-family:var(--f-m);font-size:9.5px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--celeste);padding-bottom:4px}
+.cmp-i{display:flex;flex-direction:column;align-items:center;gap:12px}
+.cmp-i .mono{color:#5E8296;font-size:8.5px}
+/* nota */
+.nota{background:#FFF8E9;border:1px solid #F0DEB5;border-radius:16px;padding:24px 26px;margin-top:32px;
+  display:flex;gap:16px;align-items:flex-start}
+.nota .ic{width:24px;height:24px;border-radius:50%;background:#E8A33D;color:#fff;flex-shrink:0;
+  display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px}
+.nota p{font-size:14.5px;line-height:1.6;color:#6B5320}
+.nota strong{color:#4A3812}
+@media (max-width:900px){
+  .wrap,.routes .in{padding:0 22px}
+  .g3,.pal,.dont{grid-template-columns:1fr 1fr}
+  .build{grid-template-columns:1fr;gap:28px}
+  .sec h2{font-size:24px} .cmp{padding:24px}
+  .cmp-row{gap:22px} .cmp-lbl{width:100%}
+}
+@media (max-width:560px){ .g2,.g3,.pal,.dont{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <linearGradient id="lg-j" x1="8" y1="40" x2="36" y2="4" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#3BB8E8"/><stop offset=".55" stop-color="#7FD6F5"/><stop offset="1" stop-color="#3ED9A4"/>
+  </linearGradient>
+  <clipPath id="cp-jer"><rect x="18.5" y="17.4" width="7" height="11.2" rx="1"/></clipPath>
+  <!-- la jeringa completa, reutilizable: dos barras, graduaciones, cono y aguja -->
+  <g id="jeringa">
+    <rect x="18" y="10.2" width="8" height="2.4" rx="1.2" fill="currentColor"/>
+    <rect x="21.2" y="12.6" width="1.6" height="2.6" fill="currentColor"/>
+    <rect x="17" y="15.2" width="10" height="2.2" rx="1.1" fill="currentColor"/>
+    <rect x="18.5" y="17.4" width="7" height="11.2" rx="1" fill="currentColor" opacity=".26"/>
+    <g clip-path="url(#cp-jer)"><rect x="18.5" y="23.2" width="7" height="5.4" fill="url(#lg-j)"/></g>
+    <g stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+      <path d="M19.3 19.2h2.7M19.3 22.2h2.7"/>
+    </g>
+    <rect x="18.5" y="17.4" width="7" height="11.2" rx="1" fill="none" stroke="currentColor" stroke-width="1.5"/>
+    <path d="M20.6 28.6h2.8l-.7 1.6h-1.4z" fill="currentColor"/>
+    <path d="M22 30.2V34.1" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+  </g>
+  <clipPath id="cp-fra"><rect x="18.2" y="16.8" width="7.6" height="11" rx="2.2"/></clipPath>
+
+  <!-- ══ JERINGA · completa ══ -->
+  <symbol id="mkj" viewBox="0 0 44 44">
+    <path id="shJ" d="M22 4.5L35.5 9.5V21.5C35.5 30.5 29.5 36.2 22 39.5C14.5 36.2 8.5 30.5 8.5 21.5V9.5Z"
+          fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" opacity=".22"/>
+    <path d="M22 4.5L35.5 9.5V21.5C35.5 30.5 29.5 36.2 22 39.5C14.5 36.2 8.5 30.5 8.5 21.5V9.5Z"
+          fill="none" stroke="url(#lg-j)" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"
+          stroke-dasharray="80.5 100.7" class="covJ"/>
+    <use href="#jeringa"/>
+  </symbol>
+
+  <!-- ══ JERINGA · compacta para 24 px: aguja engrosada a 3,2 para que cale limpio ══ -->
+  <symbol id="mkj-s" viewBox="0 0 44 44">
+    <mask id="mkJs">
+      <rect width="44" height="44" fill="#000"/>
+      <path d="M22 4.5L35.5 9.5V21.5C35.5 30.5 29.5 36.2 22 39.5C14.5 36.2 8.5 30.5 8.5 21.5V9.5Z" fill="#fff"/>
+      <rect x="17.6" y="9.9" width="8.8" height="3" rx="1.5" fill="#000"/>
+      <rect x="20.7" y="12.6" width="2.6" height="2.8" fill="#000"/>
+      <rect x="16.6" y="14.8" width="10.8" height="3" rx="1.5" fill="#000"/>
+      <rect x="18.1" y="17.6" width="7.8" height="11.2" rx="1.2" fill="#000"/>
+      <rect x="20.4" y="28.6" width="3.2" height="5.6" rx="1.6" fill="#000"/>
+    </mask>
+    <rect width="44" height="44" fill="url(#lg-j)" mask="url(#mkJs)"/>
+  </symbol>
+
+  <!-- ══ JERINGA · 16 px: sin aguja. A ese tamaño no cala y sólo ensucia ══ -->
+  <symbol id="mkj-xs" viewBox="0 0 44 44">
+    <mask id="mkJxs">
+      <rect width="44" height="44" fill="#000"/>
+      <path d="M22 4.5L35.5 9.5V21.5C35.5 30.5 29.5 36.2 22 39.5C14.5 36.2 8.5 30.5 8.5 21.5V9.5Z" fill="#fff"/>
+      <rect x="16.4" y="10" width="11.2" height="3.4" rx="1.7" fill="#000"/>
+      <rect x="17.6" y="15.6" width="8.8" height="13.6" rx="1.6" fill="#000"/>
+    </mask>
+    <rect width="44" height="44" fill="url(#lg-j)" mask="url(#mkJxs)"/>
+  </symbol>
+
+  <!-- ══ JERINGA · monocromo ══ -->
+  <symbol id="mkj-mono" viewBox="0 0 44 44">
+    <path d="M22 4.5L35.5 9.5V21.5C35.5 30.5 29.5 36.2 22 39.5C14.5 36.2 8.5 30.5 8.5 21.5V9.5Z"
+          fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" opacity=".3"/>
+    <path d="M22 4.5L35.5 9.5V21.5C35.5 30.5 29.5 36.2 22 39.5C14.5 36.2 8.5 30.5 8.5 21.5V9.5Z"
+          fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"
+          stroke-dasharray="80.5 100.7" class="covJ"/>
+    <rect x="18" y="10.2" width="8" height="2.4" rx="1.2" fill="currentColor"/>
+    <rect x="21.2" y="12.6" width="1.6" height="2.6" fill="currentColor"/>
+    <rect x="17" y="15.2" width="10" height="2.2" rx="1.1" fill="currentColor"/>
+    <rect x="18.5" y="17.4" width="7" height="11.2" rx="1" fill="currentColor" opacity=".26"/>
+    <g clip-path="url(#cp-jer)"><rect x="18.5" y="23.2" width="7" height="5.4" fill="currentColor"/></g>
+    <g stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M19.3 19.2h2.7M19.3 22.2h2.7"/></g>
+    <rect x="18.5" y="17.4" width="7" height="11.2" rx="1" fill="none" stroke="currentColor" stroke-width="1.5"/>
+    <path d="M20.6 28.6h2.8l-.7 1.6h-1.4z" fill="currentColor"/>
+    <path d="M22 30.2V34.1" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+  </symbol>
+
+  <!-- ══ JERINGA · ícono de app ══ -->
+  <symbol id="mkj-box" viewBox="0 0 44 44">
+    <rect width="44" height="44" rx="12" fill="#061318"/>
+    <g transform="translate(22 22) scale(.76) translate(-22 -22)">
+      <path d="M22 4.5L35.5 9.5V21.5C35.5 30.5 29.5 36.2 22 39.5C14.5 36.2 8.5 30.5 8.5 21.5V9.5Z"
+            fill="none" stroke="#fff" stroke-width="2.8" stroke-linejoin="round" opacity=".24"/>
+      <path d="M22 4.5L35.5 9.5V21.5C35.5 30.5 29.5 36.2 22 39.5C14.5 36.2 8.5 30.5 8.5 21.5V9.5Z"
+            fill="none" stroke="url(#lg-j)" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"
+            stroke-dasharray="80.5 100.7" class="covJ"/>
+      <g color="#fff"><use href="#jeringa"/></g>
+    </g>
+  </symbol>
+
+  <!-- ══ FRASCO · para comparar ══ -->
+  <symbol id="mkf2" viewBox="0 0 44 44">
+    <path d="M22 4.5L35.5 9.5V21.5C35.5 30.5 29.5 36.2 22 39.5C14.5 36.2 8.5 30.5 8.5 21.5V9.5Z"
+          fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" opacity=".22"/>
+    <path d="M22 4.5L35.5 9.5V21.5C35.5 30.5 29.5 36.2 22 39.5C14.5 36.2 8.5 30.5 8.5 21.5V9.5Z"
+          fill="none" stroke="url(#lg-j)" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"
+          stroke-dasharray="80.5 100.7" class="covJ"/>
+    <rect x="19.6" y="13.4" width="4.8" height="3.1" rx="1" fill="currentColor"/>
+    <rect x="18.2" y="16.8" width="7.6" height="11" rx="2.2" fill="currentColor" opacity=".3"/>
+    <g clip-path="url(#cp-fra)"><rect x="18.2" y="22.2" width="7.6" height="6" fill="url(#lg-j)"/></g>
+    <rect x="18.2" y="16.8" width="7.6" height="11" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.4"/>
+  </symbol>
+  <symbol id="mkf2-s" viewBox="0 0 44 44">
+    <mask id="mkF2s">
+      <rect width="44" height="44" fill="#000"/>
+      <path d="M22 4.5L35.5 9.5V21.5C35.5 30.5 29.5 36.2 22 39.5C14.5 36.2 8.5 30.5 8.5 21.5V9.5Z" fill="#fff"/>
+      <rect x="19.2" y="12.6" width="5.6" height="3.6" rx="1.2" fill="#000"/>
+      <rect x="17.6" y="16.6" width="8.8" height="12.4" rx="2.6" fill="#000"/>
+    </mask>
+    <rect width="44" height="44" fill="url(#lg-j)" mask="url(#mkF2s)"/>
+  </symbol>
+
+  <!-- ══ La jeringa original, para referencia ══ -->
+  <symbol id="mkj-viejo" viewBox="0 0 44 44">
+    <path d="M22 4.5L35.5 9.5V21.5C35.5 30.5 29.5 36.2 22 39.5C14.5 36.2 8.5 30.5 8.5 21.5V9.5Z"
+          fill="none" stroke="#0B4A7F" stroke-width="3.2" stroke-linejoin="round"/>
+    <g stroke="#0B4A7F" stroke-width="1.7" fill="none" stroke-linecap="round">
+      <path d="M18.4 10.5h7.2M20 10.5v3.2M24 10.5v3.2M19.2 13.7h5.6M22 30v4.2"/>
+    </g>
+    <rect x="19.2" y="13.7" width="5.6" height="16.3" rx="1" fill="none" stroke="#0B4A7F" stroke-width="1.7"/>
+    <rect x="20.4" y="20" width="3.2" height="9" fill="#21B39B"/>
+  </symbol>
+</defs></svg>
+
+<div class="routes"><div class="in">
+  <span class="mono">Rutas</span>
+  <a href="index.html">A · Frasco</a>
+  <a href="opcion-a2.html">A2 · Frasco legible</a>
+  <a href="opcion-b.html">B · La V</a>
+  <a href="opcion-c.html">C · Calendario</a>
+  <a href="opcion-d.html">D · Gota</a>
+  <a href="opcion-e.html">E · Grupo</a>
+  <a href="opcion-f.html">F · La u</a>
+  <a href="evolucion.html">★ Evolución · frasco</a>
+  <a href="evolucion-jeringa.html" class="on">★ Evolución · jeringa</a>
+  <a href="contenedor.html">◆ El contenedor</a>
+</div></div>
+
+<div class="hero">
+  <div class="grat"></div>
+  <div class="wrap in">
+    <div class="mono">Evolución · con jeringa</div>
+    <div class="lock on-dark" style="gap:20px">
+      <svg style="width:76px;height:76px;color:#fff"><use href="#mkj"/></svg>
+      <span class="wm" style="font-size:62px">TuVacuna</span>
+    </div>
+    <p class="cap">Mismo escudo, misma cobertura en el contorno. Adentro, la jeringa.</p>
+  </div>
+</div>
+
+<!-- ══════════ QUÉ CAMBIÉ ══════════ -->
+<div class="wrap"><div class="sec">
+  <div class="kick">El problema técnico</div>
+  <h2>Las mismas piezas que tu jeringa. Cada una a un peso que sobrevive.</h2>
+  <p class="lead">Están todas: apoyo del pulgar, vástago, aletas, cuerpo, <strong style="color:var(--text)">las dos rallitas de medida</strong>, cono y aguja. Lo que cambia no es qué se dibuja sino con qué grosor y con cuánto aire entre las partes.</p>
+  <p class="lead" style="margin-top:16px">En el logo actual todo estaba en trazos de menos de 2 px y sin separación suficiente, así que al reducir se fundía en una mancha vertical. Acá cada detalle está calibrado contra su tamaño mínimo — y donde un detalle ya no da, hay una variante que lo deja afuera en vez de dejarlo embarrado.</p>
+
+  <div class="grid g3" style="margin-top:34px">
+    <div class="tile t-light" style="min-height:210px">
+      <span class="mono">Actual</span>
+      <svg style="width:74px;height:74px"><use href="#mkj-viejo"/></svg>
+      <span class="mono" style="position:static;color:var(--muted)">9 piezas</span>
+    </div>
+    <div class="tile t-dark" style="min-height:210px">
+      <span class="mono">Nueva</span>
+      <svg style="width:74px;height:74px;color:#fff"><use href="#mkj"/></svg>
+      <span class="mono" style="position:static;color:#5E8296">3 masas</span>
+    </div>
+    <div class="tile t-deep" style="min-height:210px">
+      <span class="mono">Calada · 24 px o menos</span>
+      <svg style="width:74px;height:74px"><use href="#mkj-s"/></svg>
+      <span class="mono" style="position:static;color:#5E8296">Silueta llena</span>
+    </div>
+  </div>
+</div></div>
+
+<!-- ══════════ CONSTRUCCIÓN ══════════ -->
+<div class="wrap"><div class="sec">
+  <div class="kick">Construcción</div>
+  <h2>Tres masas sobre el eje.</h2>
+  <div class="build">
+    <div class="build-box">
+      <svg viewBox="0 0 220 220" style="width:100%;height:auto">
+        <defs><pattern id="pgj" width="20" height="20" patternUnits="userSpaceOnUse">
+          <path d="M20 0H0v20" fill="none" stroke="#EAF1F5" stroke-width="1"/></pattern>
+          <linearGradient id="lg-bigj" x1="40" y1="200" x2="180" y2="20" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#3BB8E8"/><stop offset=".55" stop-color="#7FD6F5"/><stop offset="1" stop-color="#3ED9A4"/>
+          </linearGradient>
+          <clipPath id="cp-bigj"><rect x="92.5" y="87" width="35" height="56" rx="5"/></clipPath></defs>
+        <rect width="220" height="220" fill="url(#pgj)"/>
+        <g stroke="#DBE6ED" stroke-width="1" stroke-dasharray="3 4" fill="none">
+          <path d="M110 0v220M0 55h220M0 82h220M0 139h220M0 171h220"/>
+        </g>
+        <path id="bigShJ" d="M110 22.5L177.5 47.5V107.5C177.5 152.5 147.5 181 110 197.5C72.5 181 42.5 152.5 42.5 107.5V47.5Z"
+              fill="none" stroke="#0C2430" stroke-width="13" stroke-linejoin="round" opacity=".18"/>
+        <path d="M110 22.5L177.5 47.5V107.5C177.5 152.5 147.5 181 110 197.5C72.5 181 42.5 152.5 42.5 107.5V47.5Z"
+              fill="none" stroke="url(#lg-bigj)" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"
+              stroke-dasharray="432 540" id="bigCovJ"/>
+        <rect x="90" y="51" width="40" height="12" rx="6" fill="#0C2430"/>
+        <rect x="106" y="63" width="8" height="13" fill="#0C2430"/>
+        <rect x="85" y="76" width="50" height="11" rx="5.5" fill="#0C2430"/>
+        <rect x="92.5" y="87" width="35" height="56" rx="5" fill="#0C2430" opacity=".22"/>
+        <g clip-path="url(#cp-bigj)"><rect x="92.5" y="116" width="35" height="27" fill="url(#lg-bigj)"/></g>
+        <g stroke="#0C2430" stroke-width="7.5" stroke-linecap="round">
+          <path d="M96.5 96h13.5M96.5 111h13.5"/></g>
+        <rect x="92.5" y="87" width="35" height="56" rx="5" fill="none" stroke="#0C2430" stroke-width="7.5"/>
+        <path d="M103 143h14l-3.5 8h-7z" fill="#0C2430"/>
+        <path d="M110 151V170.5" stroke="#0C2430" stroke-width="6" stroke-linecap="round"/>
+        <g font-family="JetBrains Mono" font-size="9" fill="#5C7686" letter-spacing="1">
+          <text x="185" y="58">01</text><text x="185" y="106">02</text><text x="185" y="174">03</text>
+        </g>
+      </svg>
+    </div>
+    <ul class="notes">
+      <li><b>01</b><span><strong>Dos barras, como la tuya.</strong> Apoyo del pulgar arriba y aletas abajo, separadas por el vástago. Las aletas van más anchas que el cuerpo: eso es lo que hace que se lea jeringa y no termómetro.</span></li>
+      <li><b>02</b><span><strong>Las rallitas de medida.</strong> Dos marcas de 1,5 de grosor a 3 de distancia. Medí varias combinaciones: con menos separación se tocan entre sí, con menos grosor desaparecen. Se leen hasta 40 px y se funden a 32.</span></li>
+      <li><b>03</b><span><strong>Aguja de trazo constante.</strong> 1,4 de grosor con terminal redondeado, sin punta afilada. Se lee como aguja sin resultar agresiva. En la versión calada de 24 px sube a 3,2, porque por debajo de ese grosor el calado no llega a abrirse.</span></li>
+      <li><b>04</b><span><strong>El contorno sigue siendo la cobertura.</strong> Sin cambios respecto de la versión con frasco: el escudo se rellena según lo que llevás cumplido.</span></li>
+    </ul>
+  </div>
+</div></div>
+
+<!-- ══════════ COMPARACIÓN POR TAMAÑOS ══════════ -->
+<div class="wrap"><div class="sec">
+  <div class="kick">Jeringa vs. frasco</div>
+  <h2>Lado a lado, a los cuatro tamaños que importan.</h2>
+  <p class="lead">Es la comparación que te deja decidir con evidencia y no de memoria. Mirá sobre todo la fila de 16 px.</p>
+
+  <div class="cmp">
+    <div class="cmp-row">
+      <div class="cmp-lbl">Jeringa</div>
+      <div class="cmp-i"><svg style="width:64px;height:64px;color:#fff"><use href="#mkj"/></svg><span class="mono">64</span></div>
+      <div class="cmp-i"><svg style="width:40px;height:40px;color:#fff"><use href="#mkj"/></svg><span class="mono">40</span></div>
+      <div class="cmp-i"><svg style="width:32px;height:32px;color:#fff"><use href="#mkj"/></svg><span class="mono">32</span></div>
+      <div class="cmp-i"><svg style="width:24px;height:24px"><use href="#mkj-s"/></svg><span class="mono">24 calada</span></div>
+      <div class="cmp-i"><svg style="width:16px;height:16px"><use href="#mkj-xs"/></svg><span class="mono">16 sin aguja</span></div>
+    </div>
+    <div class="cmp-row">
+      <div class="cmp-lbl">Frasco</div>
+      <div class="cmp-i"><svg style="width:64px;height:64px;color:#fff"><use href="#mkf2"/></svg><span class="mono">64</span></div>
+      <div class="cmp-i"><svg style="width:40px;height:40px;color:#fff"><use href="#mkf2"/></svg><span class="mono">40</span></div>
+      <div class="cmp-i"><svg style="width:32px;height:32px;color:#fff"><use href="#mkf2"/></svg><span class="mono">32</span></div>
+      <div class="cmp-i"><svg style="width:24px;height:24px"><use href="#mkf2-s"/></svg><span class="mono">24 calada</span></div>
+      <div class="cmp-i"><svg style="width:16px;height:16px"><use href="#mkf2-s"/></svg><span class="mono">16 calada</span></div>
+    </div>
+    <div class="cmp-row">
+      <div class="cmp-lbl" style="color:#8FA8B4">Actual</div>
+      <div class="cmp-i"><svg style="width:64px;height:64px"><use href="#mkj-viejo"/></svg><span class="mono">64</span></div>
+      <div class="cmp-i"><svg style="width:40px;height:40px"><use href="#mkj-viejo"/></svg><span class="mono">40</span></div>
+      <div class="cmp-i"><svg style="width:32px;height:32px"><use href="#mkj-viejo"/></svg><span class="mono">32</span></div>
+      <div class="cmp-i"><svg style="width:24px;height:24px"><use href="#mkj-viejo"/></svg><span class="mono">24</span></div>
+      <div class="cmp-i"><svg style="width:16px;height:16px"><use href="#mkj-viejo"/></svg><span class="mono">16</span></div>
+    </div>
+  </div>
+
+  <div class="nota" style="background:#EAF4FA;border-color:#BEDCEC">
+    <span class="ic" style="background:var(--celeste-dk)">i</span>
+    <p style="color:#1D4C64"><strong style="color:#0C3247">El límite que encontré midiendo.</strong> Rastericé la marca calada y medí la opacidad píxel por píxel en la zona de la aguja. A 32 y 24 px cala limpio si el grosor sube a 3,2. A <strong style="color:#0C3247">16 px no cala nunca</strong>: probé 1,8 · 2,6 · 3,2 y 3,8 y la aguja sigue medio rellena — es una forma demasiado fina para ese tamaño, no es un problema de dibujo. Por eso la versión de 16 px va sin aguja: una silueta limpia se lee mejor que un corte embarrado. El frasco no tiene este problema porque no tiene ninguna parte fina.</p>
+  </div>
+
+  <div class="nota">
+    <span class="ic">!</span>
+    <p><strong>Una cosa para tener presente, y después es decisión tuya.</strong> La jeringa resuelta así funciona bien y respeta el sistema. El único punto que no se arregla con dibujo es que la aguja es, para una parte de la gente, la imagen que asocia con el momento incómodo — y esta app existe para que más gente se vacune. Si el logo va a vivir sobre todo en la app, donde el usuario ya decidió entrar, pesa poco. Si va a vivir en campañas para convencer a alguien indeciso, pesa más.</p>
+  </div>
+</div></div>
+
+<!-- ══════════ VARIANTES ══════════ -->
+<div class="wrap"><div class="sec">
+  <div class="kick">Variantes</div>
+  <h2>Cuatro configuraciones.</h2>
+  <div class="grid g2">
+    <div class="tile t-dark"><span class="mono">Horizontal · principal</span>
+      <div class="lock on-dark">
+        <svg style="width:38px;height:38px;color:#fff"><use href="#mkj"/></svg>
+        <span class="wm" style="font-size:31px">TuVacuna</span></div>
+    </div>
+    <div class="tile t-light"><span class="mono">Horizontal · fondo claro</span>
+      <div class="lock on-light">
+        <svg style="width:38px;height:38px;color:var(--abyss)"><use href="#mkj"/></svg>
+        <span class="wm" style="font-size:31px">TuVacuna</span></div>
+    </div>
+  </div>
+  <div class="grid g3">
+    <div class="tile t-deep"><span class="mono">Apilada</span>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:15px">
+        <svg style="width:54px;height:54px;color:#fff"><use href="#mkj"/></svg>
+        <span style="font-size:25px;color:#fff;font-weight:600;letter-spacing:-.045em">TuVacuna</span></div>
+    </div>
+    <div class="tile t-light"><span class="mono">Ícono de app</span>
+      <svg style="width:66px;height:66px"><use href="#mkj-box"/></svg></div>
+    <div class="tile t-cel"><span class="mono">Monocromo</span>
+      <svg style="width:62px;height:62px;color:var(--abyss)"><use href="#mkj-mono"/></svg></div>
+  </div>
+</div></div>
+
+<!-- ══════════ COLOR ══════════ -->
+<div class="wrap"><div class="sec">
+  <div class="kick">Color</div>
+  <h2>Tu azul y tu verde, actualizados.</h2>
+  <div class="pal">
+    <div class="sw"><div class="c" style="background:#0B4A7F"></div><div class="m"><div class="n">Azul actual</div><div class="h">#0B4A7F → #061318</div></div></div>
+    <div class="sw"><div class="c" style="background:#3BB8E8"></div><div class="m"><div class="n">Celeste</div><div class="h">#3BB8E8</div></div></div>
+    <div class="sw"><div class="c" style="background:#21B39B"></div><div class="m"><div class="n">Verde actual</div><div class="h">#21B39B → #3ED9A4</div></div></div>
+    <div class="sw"><div class="c" style="background:#3ED9A4"></div><div class="m"><div class="n">Vital</div><div class="h">#3ED9A4</div></div></div>
+  </div>
+</div></div>
+
+<!-- ══════════ USOS INCORRECTOS ══════════ -->
+<div class="wrap"><div class="sec">
+  <div class="kick">Usos incorrectos</div>
+  <h2>Qué rompe la marca.</h2>
+  <div class="dont">
+    <div class="d-i">
+      <div class="box"><svg style="width:56px;height:56px;color:#0C2430;transform:rotate(20deg)"><use href="#mkj"/></svg></div>
+      <div class="d-hd"><span class="x">✕</span><span class="lbl">No rotarla. La jeringa va vertical.</span></div>
+    </div>
+    <div class="d-i">
+      <div class="box"><svg style="width:54px;height:54px;color:#0C2430;transform:scaleX(1.5)"><use href="#mkj"/></svg></div>
+      <div class="d-hd"><span class="x">✕</span><span class="lbl">No deformarla. La silueta es fija.</span></div>
+    </div>
+    <div class="d-i">
+      <div class="box"><svg viewBox="0 0 44 44" style="width:56px;height:56px;color:#0C2430">
+        <use href="#mkj"/>
+        <g stroke="currentColor" stroke-width=".55" stroke-linecap="round" opacity=".9">
+          <path d="M19.3 18.6h2.4M19.3 20h2.4M19.3 21.4h2.4M19.3 22.8h2.4M19.3 24.2h2.4"/></g>
+      </svg></div>
+      <div class="d-hd"><span class="x">✕</span><span class="lbl">No pasar de dos rallitas. Más se empastan.</span></div>
+    </div>
+    <div class="d-i">
+      <div class="box"><svg style="width:16px;height:16px;color:#0C2430"><use href="#mkj"/></svg></div>
+      <div class="d-hd"><span class="x">✕</span><span class="lbl">No usar la completa bajo 24 px. Va la calada.</span></div>
+    </div>
+  </div>
+</div></div>
+
+<div style="background:var(--abyss);padding:80px 0">
+  <div class="wrap" style="text-align:center">
+    <div class="lock on-dark" style="gap:16px">
+      <svg style="width:46px;height:46px;color:#fff"><use href="#mkj"/></svg>
+      <span class="wm" style="font-size:38px">TuVacuna</span>
+    </div>
+    <p class="mono" style="color:#5E8296;margin-top:28px">Inter Tight 600 · tracking −0.045em</p>
+  </div>
+</div>
+
+<script>
+/* El contorno del escudo no es un círculo: se mide para que la cobertura sea 80 % exacto. */
+(function(){
+  var p=document.getElementById('shJ'); if(!p||!p.getTotalLength) return;
+  var L=p.getTotalLength();
+  document.querySelectorAll('.covJ').forEach(function(el){
+    el.setAttribute('stroke-dasharray',(L*0.8).toFixed(2)+' '+L.toFixed(2));
+  });
+  var b=document.getElementById('bigShJ');
+  if(b&&b.getTotalLength){
+    var LB=b.getTotalLength(), c=document.getElementById('bigCovJ');
+    if(c) c.setAttribute('stroke-dasharray',(LB*0.8).toFixed(2)+' '+LB.toFixed(2));
+  }
+})();
+</script>
+</body>
+</html>

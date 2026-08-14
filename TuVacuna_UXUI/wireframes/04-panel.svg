@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1024" viewBox="0 0 1440 1024" fill="none">
+<rect width="1440" height="1024" fill="#FFFFFF"/>
+<g id="01 Panel lateral">
+<rect x="0" y="0" width="246" height="1024" rx="0" fill="#FAFBFC"/>
+<path d="M246 0L246 1024" stroke="#DCE0E6" stroke-width="1"/>
+<rect x="24" y="30" width="26" height="26" rx="8" fill="#B9BFC8"/>
+<text x="60" y="48" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#3F4753" text-anchor="start" letter-spacing="0">TuVacuna</text>
+<rect x="14" y="86" width="218" height="38" rx="10" fill="#EDEFF2" stroke="#C9CED6" stroke-width="1"/>
+<rect x="28" y="96" width="16" height="16" rx="4" fill="#B9BFC8"/>
+<text x="56" y="109" font-family="Inter, sans-serif" font-size="13.5" font-weight="600" fill="#3F4753" text-anchor="start" letter-spacing="0">Panel</text>
+<rect x="28" y="140" width="16" height="16" rx="4" fill="#B9BFC8"/>
+<text x="56" y="153" font-family="Inter, sans-serif" font-size="13.5" font-weight="500" fill="#8A929D" text-anchor="start" letter-spacing="0">Mi carnet</text>
+<rect x="28" y="184" width="16" height="16" rx="4" fill="#B9BFC8"/>
+<text x="56" y="197" font-family="Inter, sans-serif" font-size="13.5" font-weight="500" fill="#8A929D" text-anchor="start" letter-spacing="0">Calendario</text>
+<rect x="28" y="228" width="16" height="16" rx="4" fill="#B9BFC8"/>
+<text x="56" y="241" font-family="Inter, sans-serif" font-size="13.5" font-weight="500" fill="#8A929D" text-anchor="start" letter-spacing="0">Centros</text>
+<rect x="28" y="272" width="16" height="16" rx="4" fill="#B9BFC8"/>
+<text x="56" y="285" font-family="Inter, sans-serif" font-size="13.5" font-weight="500" fill="#8A929D" text-anchor="start" letter-spacing="0">Familia</text>
+<rect x="28" y="316" width="16" height="16" rx="4" fill="#B9BFC8"/>
+<text x="56" y="329" font-family="Inter, sans-serif" font-size="13.5" font-weight="500" fill="#8A929D" text-anchor="start" letter-spacing="0">Asistente</text>
+<text x="24" y="376" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="1.1">ÍTEM ACTIVO: FONDO + PESO</text>
+<path d="M14 906H232" stroke="#DCE0E6" stroke-width="1"/>
+<rect x="28" y="928" width="16" height="16" rx="4" fill="#B9BFC8"/>
+<text x="56" y="941" font-family="Inter, sans-serif" font-size="13.5" font-weight="500" fill="#8A929D" text-anchor="start" letter-spacing="0">Salir</text>
+<circle cx="38" cy="978" r="17" fill="#B9BFC8"/>
+<rect x="64" y="968" width="96" height="11" rx="3" fill="#3F4753"/>
+<rect x="64" y="984" width="76" height="8" rx="4.0" fill="#EDEFF2"/>
+</g>
+<g id="02 Encabezado">
+<text x="40" y="40" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#A8AFB9" text-anchor="start" letter-spacing="1">02</text>
+<text x="40" y="55" font-family="Inter, sans-serif" font-size="9.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="0.9">SALUDO</text>
+<rect x="286" y="38" width="220" height="30" rx="4" fill="#3F4753"/>
+<rect x="286" y="82" width="420" height="9" rx="4.5" fill="#EDEFF2"/>
+<rect x="1210" y="40" width="190" height="44" rx="22.0" fill="#3F4753"/>
+<text x="1305.0" y="66.5" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.2">Agendar turno</text>
+<text x="286" y="112" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="1.1">SALUDO + ESTADO EN UNA LÍNEA + ACCIÓN PRINCIPAL</text>
+</g>
+<g id="03 Grupo familiar">
+<text x="40" y="138" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#A8AFB9" text-anchor="start" letter-spacing="1">03</text>
+<text x="40" y="153" font-family="Inter, sans-serif" font-size="9.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="0.9">PERFILES</text>
+<rect x="286" y="132" width="132" height="40" rx="20" fill="#EDEFF2" stroke="#C9CED6" stroke-width="1"/>
+<circle cx="307" cy="152" r="13" fill="#B9BFC8"/>
+<rect x="328" y="148" width="72" height="8" rx="4.0" fill="#EDEFF2"/>
+<rect x="428" y="132" width="108" height="40" rx="20" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<circle cx="449" cy="152" r="13" fill="#B9BFC8"/>
+<rect x="470" y="148" width="48" height="8" rx="4.0" fill="#EDEFF2"/>
+<rect x="546" y="132" width="104" height="40" rx="20" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<circle cx="567" cy="152" r="13" fill="#B9BFC8"/>
+<rect x="588" y="148" width="44" height="8" rx="4.0" fill="#EDEFF2"/>
+<rect x="660" y="132" width="150" height="40" rx="20" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="735" y="157" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="#8A929D" text-anchor="middle" letter-spacing="0.3">+  Agregar familiar</text>
+<text x="286" y="194" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="1.1">SELECTOR DE PERSONA · CAMBIA TODO EL CONTENIDO DE ABAJO</text>
+</g>
+<g id="04 Cobertura">
+<text x="40" y="222" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#A8AFB9" text-anchor="start" letter-spacing="1">04</text>
+<text x="40" y="237" font-family="Inter, sans-serif" font-size="9.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="0.9">MÉTRICA</text>
+<rect x="286" y="212" width="628" height="196" rx="14" fill="#EDEFF2" stroke="#C9CED6" stroke-width="1"/>
+<circle cx="376" cy="310.0" r="52" fill="None" stroke="#C9CED6" stroke-width="13"/>
+<circle cx="376" cy="310.0" r="52" fill="none" stroke="#3F4753" stroke-width="13" stroke-linecap="round" stroke-dasharray="261.38 326.73" transform="rotate(-90 376 310.0)"/>
+<text x="376" y="318.0" font-family="Inter, sans-serif" font-size="24" font-weight="700" fill="#3F4753" text-anchor="middle" letter-spacing="0">80%</text>
+<rect x="464" y="252" width="210" height="15" rx="3" fill="#3F4753"/>
+<rect x="464" y="278" width="300" height="8" rx="4.0" fill="#EDEFF2"/>
+<circle cx="470" cy="310" r="5" fill="#B9BFC8"/>
+<text x="484" y="314" font-family="Inter, sans-serif" font-size="12.5" font-weight="500" fill="#8A929D" text-anchor="start" letter-spacing="0">16 aplicadas</text>
+<circle cx="470" cy="334" r="5" fill="#B9BFC8"/>
+<text x="484" y="338" font-family="Inter, sans-serif" font-size="12.5" font-weight="500" fill="#8A929D" text-anchor="start" letter-spacing="0">3 próximas</text>
+<circle cx="470" cy="358" r="5" fill="#B9BFC8"/>
+<text x="484" y="362" font-family="Inter, sans-serif" font-size="12.5" font-weight="500" fill="#8A929D" text-anchor="start" letter-spacing="0">1 atrasada</text>
+<text x="286" y="422" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="1.1">ANILLO AL 80 % + DESGLOSE EN 3 ESTADOS</text>
+</g>
+<g id="05 Qué sigue">
+<text x="40" y="466" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#A8AFB9" text-anchor="start" letter-spacing="1">05</text>
+<text x="40" y="481" font-family="Inter, sans-serif" font-size="9.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="0.9">URGENCIAS</text>
+<rect x="286" y="456" width="628" height="316" rx="14" fill="#EDEFF2" stroke="#C9CED6" stroke-width="1"/>
+<rect x="310" y="480" width="67.5" height="15" rx="3" fill="#3F4753"/>
+<rect x="310" y="506" width="345.40000000000003" height="8" rx="4.0" fill="#EDEFF2"/>
+<path d="M310 538H890" stroke="#DCE0E6" stroke-width="1"/>
+<circle cx="332" cy="567" r="18" fill="None" stroke="#C9CED6" stroke-width="2"/>
+<rect x="362" y="557" width="176" height="12" rx="3" fill="#3F4753"/>
+<rect x="362" y="577" width="210" height="7" rx="3.5" fill="#EDEFF2"/>
+<rect x="698" y="557" width="92" height="24" rx="12.0" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="744.0" y="573.0" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#8A929D" text-anchor="middle" letter-spacing="0.6">ESTADO</text>
+<rect x="802" y="556" width="88" height="30" rx="15.0" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="846.0" y="575.5" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#3F4753" text-anchor="middle" letter-spacing="0.2">Agendar</text>
+<path d="M310 600H890" stroke="#DCE0E6" stroke-width="1"/>
+<circle cx="332" cy="629" r="18" fill="None" stroke="#C9CED6" stroke-width="2"/>
+<rect x="362" y="619" width="176" height="12" rx="3" fill="#3F4753"/>
+<rect x="362" y="639" width="210" height="7" rx="3.5" fill="#EDEFF2"/>
+<rect x="698" y="619" width="92" height="24" rx="12.0" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="744.0" y="635.0" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#8A929D" text-anchor="middle" letter-spacing="0.6">ESTADO</text>
+<rect x="802" y="618" width="88" height="30" rx="15.0" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="846.0" y="637.5" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#3F4753" text-anchor="middle" letter-spacing="0.2">Agendar</text>
+<path d="M310 662H890" stroke="#DCE0E6" stroke-width="1"/>
+<circle cx="332" cy="691" r="18" fill="None" stroke="#C9CED6" stroke-width="2"/>
+<rect x="362" y="681" width="176" height="12" rx="3" fill="#3F4753"/>
+<rect x="362" y="701" width="210" height="7" rx="3.5" fill="#EDEFF2"/>
+<rect x="698" y="681" width="92" height="24" rx="12.0" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="744.0" y="697.0" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#8A929D" text-anchor="middle" letter-spacing="0.6">ESTADO</text>
+<rect x="802" y="680" width="88" height="30" rx="15.0" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="846.0" y="699.5" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#3F4753" text-anchor="middle" letter-spacing="0.2">Agendar</text>
+<path d="M310 724H890" stroke="#DCE0E6" stroke-width="1"/>
+<text x="310" y="750" font-family="Inter, sans-serif" font-size="12.5" font-weight="600" fill="#8A929D" text-anchor="start" letter-spacing="0">Ver todo el historial</text>
+<text x="286" y="786" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="1.1">ORDENADO POR URGENCIA · ETIQUETA DE ESTADO + ACCIÓN DIRECTA</text>
+</g>
+<g id="06 Racha">
+<text x="40" y="222" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#A8AFB9" text-anchor="start" letter-spacing="1">06</text>
+<text x="40" y="237" font-family="Inter, sans-serif" font-size="9.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="0.9">ENGANCHE</text>
+<rect x="934" y="212" width="466" height="252" rx="14" fill="#3F4753"/>
+<rect x="958" y="236" width="74" height="13" rx="3" fill="#FFFFFF" opacity=".55"/>
+<rect x="958" y="260" width="150" height="8" rx="4" fill="#FFFFFF" opacity=".28"/>
+<text x="958" y="322" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="0">128</text>
+<rect x="958" y="338" width="130" height="8" rx="4" fill="#FFFFFF" opacity=".4"/>
+<rect x="958.0" y="370" width="53.714285714285715" height="30" rx="6" fill="#FFFFFF" opacity=".5"/>
+<rect x="1017.7142857142857" y="370" width="53.714285714285715" height="30" rx="6" fill="#FFFFFF" opacity=".5"/>
+<rect x="1077.4285714285713" y="370" width="53.714285714285715" height="30" rx="6" fill="#FFFFFF" opacity=".5"/>
+<rect x="1137.142857142857" y="370" width="53.714285714285715" height="30" rx="6" fill="#FFFFFF" opacity=".5"/>
+<rect x="1196.857142857143" y="370" width="53.714285714285715" height="30" rx="6" fill="#FFFFFF" opacity=".5"/>
+<rect x="1256.5714285714284" y="370" width="53.714285714285715" height="30" rx="6" fill="#FFFFFF" opacity=".5"/>
+<rect x="1316.2857142857142" y="370" width="53.714285714285715" height="30" rx="6" fill="#FFFFFF" opacity=".18"/>
+<rect x="958" y="418" width="418" height="9" rx="4" fill="#FFFFFF" opacity=".2"/>
+<rect x="958" y="418" width="334.40000000000003" height="9" rx="4" fill="#FFFFFF" opacity=".75"/>
+<text x="934" y="478" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="1.1">ÚNICA TARJETA OSCURA · ES EL ACENTO DE LA PANTALLA</text>
+</g>
+<g id="07 Asistente">
+<text x="40" y="522" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#A8AFB9" text-anchor="start" letter-spacing="1">07</text>
+<text x="40" y="537" font-family="Inter, sans-serif" font-size="9.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="0.9">IA</text>
+<rect x="934" y="512" width="466" height="184" rx="14" fill="#EDEFF2" stroke="#C9CED6" stroke-width="1"/>
+<rect x="958" y="536" width="67.5" height="15" rx="3" fill="#3F4753"/>
+<rect x="958" y="562" width="256.3" height="8" rx="4.0" fill="#EDEFF2"/>
+<rect x="958" y="600" width="418" height="46" rx="23" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<rect x="976" y="619" width="190" height="8" rx="4.0" fill="#EDEFF2"/>
+<circle cx="1352" cy="623" r="15" fill="#3F4753"/>
+<rect x="958" y="660" width="88.0" height="24" rx="12.0" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="1002.0" y="676.0" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#8A929D" text-anchor="middle" letter-spacing="0.6">SUGERENCIA</text>
+<rect x="1066" y="660" width="88.0" height="24" rx="12.0" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="1110.0" y="676.0" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#8A929D" text-anchor="middle" letter-spacing="0.6">SUGERENCIA</text>
+<text x="934" y="710" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="1.1">ENTRADA + 2 ATAJOS</text>
+</g>
+<g id="08 Centro cercano">
+<text x="40" y="754" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#A8AFB9" text-anchor="start" letter-spacing="1">08</text>
+<text x="40" y="769" font-family="Inter, sans-serif" font-size="9.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="0.9">UBICACIÓN</text>
+<rect x="934" y="744" width="466" height="200" rx="14" fill="#EDEFF2" stroke="#C9CED6" stroke-width="1"/>
+<rect x="958" y="768" width="135.0" height="15" rx="3" fill="#3F4753"/>
+<rect x="958" y="794" width="256.3" height="8" rx="4.0" fill="#EDEFF2"/>
+<circle cx="980" cy="848" r="18" fill="None" stroke="#C9CED6" stroke-width="2"/>
+<rect x="1010" y="836" width="190" height="12" rx="3" fill="#3F4753"/>
+<rect x="1010" y="856" width="220" height="7" rx="3.5" fill="#EDEFF2"/>
+<rect x="958" y="886" width="418" height="40" rx="20.0" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1"/>
+<text x="1167.0" y="910.5" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#3F4753" text-anchor="middle" letter-spacing="0.2">Ver en el mapa</text>
+<text x="934" y="958" font-family="Inter, sans-serif" font-size="10.5" font-weight="500" fill="#A8AFB9" text-anchor="start" letter-spacing="1.1">ATAJO AL MAPA</text>
+</g>
+</svg>
